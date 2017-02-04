@@ -5,10 +5,6 @@
 
 Welcome to the NetSurf development wiki!
 
-This is a MediaWiki and the
-[[NetSurf_Development_Wiki:Formatting|netsurf_development_wiki/formatting]] page shows the markup that
-can be used.
-
 Code Documentation
 ------------------
 
