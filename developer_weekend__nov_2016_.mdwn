@@ -1,0 +1,36 @@
+[[!meta title="Developer Weekend (Nov 2016)"]]
+[[!meta author="Tlsa"]]
+[[!meta date="2016-09-21T10:04:30Z"]]
+
+
+[[!toc]]
+
+People
+------
+
+Confirmed:
+
+-   John-Mark Bell
+-   Michael Drake
+-   Vincent Sanders
+-   Daniel Silverstone
+
+Unknown:
+
+-   Rob Kendrick
+-   Chris Young
+-   ?
+
+Agenda
+------
+
+### Discussions
+
+-   urldb/metadata handling
+-   ?
+
+### Possible work items
+
+-   LibCSS media queries
+-   JavaScript
+

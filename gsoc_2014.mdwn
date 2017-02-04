@@ -1,0 +1,9 @@
+[[!meta title="GSoC 2014"]]
+[[!meta author="Tlsa"]]
+[[!meta date="2014-02-14T15:04:04Z"]]
+
+
+[[!toc]]
+
+1.  REDIRECT [[GSoC 2014 Ideas|gsoc_2014_ideas]]
+
