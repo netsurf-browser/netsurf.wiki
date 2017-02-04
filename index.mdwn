@@ -1,5 +1,5 @@
-[[!meta title="Main Page"]]
-[[!meta author="Chris"]]
+[[!meta title="NetSurf Browser Developer Wiki"]]
+[[!meta author="Netsurf Authors"]]
 [[!meta date="2016-09-10T17:42:15Z"]]
 
 
