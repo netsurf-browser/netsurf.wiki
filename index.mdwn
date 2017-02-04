@@ -64,3 +64,10 @@ Other Resources
 -   [[The Mantis issue tracker|bug_tracker]] — Information for
     using the NetSurf bug tracker.
 
+Editing the wiki
+----------------
+
+To edit the wiki, clone `git://git.netsurf-browser.org/netsurf-wiki.git` edit
+the files in question, commit, and push.  Currently there is no web-editing
+enabled.  If you want ikiwiki help, ask Daniel.
+
