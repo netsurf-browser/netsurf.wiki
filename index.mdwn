@@ -21,6 +21,7 @@ Development planning
 -   [[LibCSS|test/libcss/nstests]] — status of tests
 -   [[NetSurf using core buildsystem|netsurf_corebuild]] - proposal for source
     restructure and use of core buildsystem
+-   [[Developer Weekends|developer-weekend]] - Times we got together and did stuff
 
 ### historical
 
