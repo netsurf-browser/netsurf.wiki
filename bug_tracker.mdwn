@@ -3,6 +3,6 @@
 [[!meta date="2016-06-17T07:41:58Z"]]
 
 
-[[!toc]] The Mantis issue tracker
+The Mantis issue tracker
 is located at <http://bugs.netsurf-browser.org/mantis/>
 
