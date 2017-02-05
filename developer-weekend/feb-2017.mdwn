@@ -133,3 +133,9 @@ Frontends
 
 * **atari:** toolchains are badly in need of a refresh. will be removed if
   noone wants to maintain it.
+
+Next time
+=========
+
+We have chosen the next developer weekend to be June the 9th/10th/11th 2017.
+It shall be at the same place as this one (Males Close)
