@@ -62,7 +62,15 @@ Actions:
 `libnslayout`
 -------------
 
-> **TODO**: Michael will fill this out.
+Michael started looking at the new layout engine again.
+
+* Recalled the state of things when it was last touched.
+* Cleaning up what's there.
+* Revewing the current state of the specs that this library needs to implement.
+  * Decided to focus on CSS2.2 first, and worry about level 3/4 stuff later,
+    since they can be treated mostly as extras.
+  * Downloaded a copy of the current CSS2.2 document.
+* Planning the structure of the new layout engine.
 
 Cookies
 -------
