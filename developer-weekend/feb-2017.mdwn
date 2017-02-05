@@ -42,11 +42,19 @@ CSS Media Queries
 
 John-Mark is getting on with these
 
+Actions:
+
+> **TODO** jmb to fill out
+
 Plotter API work
 ----------------
 
-After discussion, Vince is working on updating the plotter API to
-thread the plot context through everything, for widgetery (or however you spell that)
+After discussion, Vince is working on updating the plotter API to thread the
+plot context through everything, for widgetery (or however you spell that)
+
+Actions:
+
+> **TODO:** Vince to fill out.
 
 `libnslayout`
 -------------
@@ -63,3 +71,22 @@ JavaScript and Events
 
 Daniel continues his epic horror-party into `addEventListener()` and friends.
 
+Activity:
+
+* Fixed bug in nsgenbind which meant generic onFOO handlers were always being
+  registered for 'click'. **MERGED**
+* Added support for event listeners to duktape binding
+* Added `EventTarget` IDL implementation to duktape binding
+* Added test case for `DOMNodeInserted` which sadly doesn't work on modern
+  browsers due to them switching to mutation observers.
+* Updated `Docs/UnimplementedJavascript.txt` for `EventTarget`
+
+Tests
+-----
+
+Daniel found and corrected some hiccoughs in the `test/` tree:
+
+* We were linking the system libidn rather than using `utils/punycode.c`
+  **MERGED**
+* We were at risk of going over-time on some hash table tests.
+  **MERGED**
