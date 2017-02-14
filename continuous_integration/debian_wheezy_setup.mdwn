@@ -5,8 +5,7 @@
 
 [[!toc]]
 
-Debian wheezy (7.0) OS install
-------------------------------
+## Debian wheezy (7.0) OS install
 
 Install minimal system from netinst CD (attached when VDS is created on
 phoenix) Config options:
@@ -23,8 +22,7 @@ Once installed:
 -   install sudo package and add netsurf user to sudo group
 -   edit /etc/inittab comment pty 3 through 6 and uncomment serial T0
 
-Packaged Setup for Debian wheezy (7.0)
---------------------------------------
+## Packaged Setup for Debian wheezy (7.0)
 
 on master jenkins use "manage nodes" to create new node. Ensure "remote
 fs root" is set to /var/lib/jenkins add variable JENKINS\_HOME set to
@@ -75,8 +73,7 @@ As superuser:
 
 `/etc/init.d/ns-ci-slave start`
 
-Manual Setup of Debian wheezy (7.0)
------------------------------------
+## Manual Setup of Debian wheezy (7.0)
 
 ### required packages
 

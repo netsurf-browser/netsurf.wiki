@@ -5,5 +5,5 @@
 
 [[!toc]]
 
-1.  REDIRECT [[Continuous Integration OpenBSD Setup|continuous_integration_openbsd_setup]]
+1.  REDIRECT [[Continuous Integration OpenBSD Setup|continuous_integration/openbsd_setup]]
 

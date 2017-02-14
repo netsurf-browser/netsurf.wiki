@@ -6,11 +6,10 @@
 [[!toc]] The CI system is a jenkins
 instance on <http://ci.netsurf-browser.org/>
 
-The old discussion on [[Autobuilder requirements|autobuilder_requirements]] —
+The old discussion on [[Autobuilder requirements|continuous_integration/autobuilder_requirements]] —
 lists requirements for the new autobuilder.
 
-Master
-------
+## Master
 
 The master instance is a VPS provided by Mythic beasts.
 
@@ -20,23 +19,22 @@ tunnels used to copy data between CI nodes.
 
 The Jenkins install on the master server is a snapshot release version
 
-Slave
------
+## Slave
 
 The majority of the build slaves are provided by our own
 [[virtual host server|virtual_host_server]] excepting operating
 systems which cannot be virtualised (principally MAC OS X).
 
-### [[Continuous Integration Debian Jessie Setup|continuous_integration_debian_jessie_setup]]
+### [[Continuous Integration Debian Jessie Setup|continuous_integration/debian_jessie_setup]]
 
-### [[Continuous Integration Debian Wheezy Setup|continuous_integration_debian_wheezy_setup]]
+### [[Continuous Integration Debian Wheezy Setup|continuous_integration/debian_wheezy_setup]]
 
-### [[Continuous Integration OpenBSD Setup|continuous_integration_openbsd_setup]]
+### [[Continuous Integration OpenBSD Setup|continuous_integration/openbsd_setup]]
 
-### [[Continuous Integration FreeBSD Setup|continuous_integration_freebsd_setup]]
+### [[Continuous Integration FreeBSD Setup|continuous_integration/freebsd_setup]]
 
-### [[Continuous Integration Haiku Slave Setup|continuous_integration_haiku_slave_setup]]
+### [[Continuous Integration Haiku Slave Setup|continuous_integration/haiku_slave_setup]]
 
-### [[Continuous Integration Mac OS X Snow Leopard Setup|continuous_integration_mac_os_x_snow_leopard_setup]]
+### [[Continuous Integration Mac OS X Snow Leopard Setup|continuous_integration/mac_os_x_snow_leopard_setup]]
 
-### [[Continuous Integration Mac OS X Yosemite Setup|continuous_integration_mac_os_x_yosemite_setup]]
+### [[Continuous Integration Mac OS X Yosemite Setup|continuous_integration/mac_os_x_yosemite_setup]]
