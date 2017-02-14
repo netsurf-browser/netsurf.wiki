@@ -34,13 +34,12 @@ Development planning
 Release planning
 ----------------
 
-The [[Release Process|release_process]] details what needs to
+The [[Release Process|release/process]] details what needs to
 be done for a release.
 
-[[Unreleased|netsurf_3.6]] — Organisation of next
-release.
+[[Unreleased|release/netsurf_3.7]] — Organisation of next release.
 
-[[Releases|released_versions]]
+[[Releases|release]]
 
 Google Summer of Code
 ---------------------

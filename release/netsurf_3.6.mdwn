@@ -3,14 +3,14 @@
 [[!meta date="2016-10-25T17:21:43Z"]]
 
 
-[[!toc]] This page lists the main
-goals for NetSurf 3.6.
+[[!toc]] This page lists the main goals for NetSurf 3.6.
 
-Important
----------
+# Released 
 
-Core
-----
+## Important
+
+
+## Core
 
 -   <s>it's probably worth checking if the root certificates need an
     update</s>
@@ -19,14 +19,12 @@ Core
 -   <s>fix build without libcurl (for local only and non standard http
     fetchers)</s>
 
-Docs
-----
+## Docs
 
 -   need to go on a docs rampage as everything is a bit out of date or
     missing references
 
-Frontends
----------
+## Frontends
 
 ### GTK
 
@@ -34,7 +32,7 @@ Frontends
 
 ### RISC OS
 
--   SSL cert window broken
+-   <s>SSL cert window broken</s>
 
 ### Amiga
 
