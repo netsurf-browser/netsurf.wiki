@@ -286,6 +286,8 @@ fs root" is set to /var/lib/jenkins add variable JENKINS\_HOME set to
 
 Note: replace arm64 with architecture name as required (armhf etc.)
 
+When configuring a scaleway instance the "Launch method" should be set to "start and stop this node on-demand" with the "Start script" set to `perl /usr/bin/pscw.pl start netsurf-ciworker17` and "Stop script" set to `perl /usr/bin/pscw.pl stop netsurf-ciworker17`. The Availability set to "Take this slave on-line when in demand and off-line when idle" and "in demand delay" set to 0 and "idle delay" set to 15. This will mean the node is turned off and not charged for when idle.
+
 As superuser:
 
 -   create jenkins user
