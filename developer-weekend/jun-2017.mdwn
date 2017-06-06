@@ -1,0 +1,47 @@
+[[!meta title="Developer Weekend (June 2017)"]]
+[[!meta author="Daniel Silverstone"]]
+[[!meta date="2017-06-06 12:00:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* John-Mark Bell
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+* Chris Young
+
+Apologies
+=========
+
+
+Topics
+======
+
+Cookies
+-------
+
+Media queries
+-------------
+
+Javascript
+----------
+
+
+Frontends
+=========
+
+* **cocoa:** has been removed from git but Sven has reappeared recently and we may need to consider a merge.
+
+* **atari:** toolchains are badly in need of a refresh. will be removed if
+  noone wants to maintain it.
+
+* **kolibrios:** branch has been proposed, there remain some issues to cleanup
+
+Next time
+=========
+
+We have chosen the next developer weekend to be .
+It shall be at 
