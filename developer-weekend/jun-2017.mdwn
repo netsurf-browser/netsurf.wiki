@@ -20,11 +20,6 @@ Apologies
 Topics
 ======
 
-Forms
------
-
-Daniel would like to consider ripping out the old form crap in favour of the DOM.
-
 Cookies
 -------
 
