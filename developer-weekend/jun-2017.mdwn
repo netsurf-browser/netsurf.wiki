@@ -7,18 +7,23 @@
 Attendees
 =========
 
-* John-Mark Bell
 * Michael Drake
 * Vincent Sanders
 * Daniel Silverstone
-* Chris Young
 
 Apologies
 =========
 
+* John-Mark Bell (Lurgy)
+* Chris Young (Sadly too busy)
 
 Topics
 ======
+
+Forms
+-----
+
+Daniel would like to consider ripping out the old form crap in favour of the DOM.
 
 Cookies
 -------
