@@ -42,6 +42,13 @@ Frontends
 
 * **kolibrios:** branch has been proposed, there remain some issues to cleanup
 
+Bugs
+====
+
+- triage bugtracker
+- Fix windows corewindow scrolled click and invalidate operations
+- Fix coverity out of bounds write error
+
 Next time
 =========
 
