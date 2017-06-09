@@ -34,6 +34,8 @@ Media queries
 Javascript
 ----------
 
+New layout
+----------
 
 Frontends
 =========
