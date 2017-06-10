@@ -20,17 +20,25 @@ Apologies
 Topics
 ======
 
-Cookies
--------
+Monkey
+------
 
-Media queries
--------------
-
-Javascript
-----------
+Daniel spent time cleaning up `nsmonkey` and writing an initial wrapper so that
+we can begin to explore ways in which we might use `nsmonkey` to have tests
+of the browser as a whole.  It's all a little grungy as yet; but it's a start
 
 New layout
 ----------
+
+Michael started to look at the new layout engine stuff again, particularly
+focussed around how the new layout engine will hook into the client for
+passing events back and forth.
+
+Local History / Core Window
+---------------------------
+
+Michael and Vince worked through a redraw/flicker bug in local history and
+core windows.  They fixed this and pushed a change.
 
 Frontends
 =========
