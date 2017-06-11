@@ -1,0 +1,31 @@
+[[!meta title="Developer Weekend (September 2017)"]]
+[[!meta author="Daniel Silverstone"]]
+[[!meta date="2017-09-09 12:00:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* John-Mark Bell
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+* Chris Young
+
+Apologies
+=========
+
+
+Topics
+======
+
+
+Frontends
+=========
+
+Next time
+=========
+
+We have chosen the next developer weekend to be .
+It shall be at 
