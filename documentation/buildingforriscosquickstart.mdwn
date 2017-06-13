@@ -27,7 +27,7 @@ Debian (version 8) should be installed.
 
 ### Get a copy of env.sh, which manages a build environment for you, and have it install the dependencies.
 
-    $ wget [`http://git.netsurf-browser.org/netsurf.git/plain/Docs/env.sh`](http://git.netsurf-browser.org/netsurf.git/plain/docs/env.sh)
+    $ wget http://git.netsurf-browser.org/netsurf.git/plain/docs/env.sh
     # source env.sh
     # ns-package-install
 
@@ -37,7 +37,7 @@ Debian (version 8) should be installed.
 The pre-compiled toolchains are for x86\_64 (64 bit x86 processors) and
 therefore require the Virtual Machine be installed 64Bit
 
-    $ wget [`http://ci.netsurf-browser.org/builds/toolchains/arm-unknown-riscos-2015-03-19_14-33-21.tar.xz`](http://ci.netsurf-browser.org/builds/toolchains/arm-unknown-riscos-34.tar.xz)
+    $ wget http://ci.netsurf-browser.org/builds/toolchains/arm-unknown-riscos-34.tar.xz
     # tar xvf arm-unknown-riscos-34.tar.xz -C /
 
 ### Clone all the NetSurf repositories. This creates a workspace for you to work in, /home/yourname/dev-netsurf/workspace
