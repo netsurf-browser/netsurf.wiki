@@ -57,22 +57,24 @@ The majority of the build slaves are provided by our own
 [[virtual host server|virtual_host_server]] excepting operating
 systems which cannot be virtualised (principally MAC OS X).
 
-### [[Continuous Integration Debian 9 (Stretch) Setup|continuous_integration/debian_stretch_setup]]
+### [[Debian 9 (Stretch) Setup|continuous_integration/debian_stretch_setup]]
+
+### [[Fedora 25 Setup|continuous_integration/fedora_25_setup]]
+
+### [[OpenBSD Setup|continuous_integration/openbsd_setup]]
+
+### [[FreeBSD Setup|continuous_integration/freebsd_setup]]
+
+### [[Haiku Setup|continuous_integration/haiku_slave_setup]]
+
+### [[Mac OS X Snow Leopard Setup|continuous_integration/mac_os_x_snow_leopard_setup]]
+
+### [[Mac OS X Yosemite Setup|continuous_integration/mac_os_x_yosemite_setup]]
+
+## Historical
 
 ### [[Continuous Integration Debian 8 (Jessie) Setup|continuous_integration/debian_jessie_setup]] - Obsolete
 
 ### [[Continuous Integration Debian 7 (Wheezy) Setup|continuous_integration/debian_wheezy_setup]] - Obsolete
-
-### [[Continuous Integration OpenBSD Setup|continuous_integration/openbsd_setup]]
-
-### [[Continuous Integration FreeBSD Setup|continuous_integration/freebsd_setup]]
-
-### [[Continuous Integration Haiku Slave Setup|continuous_integration/haiku_slave_setup]]
-
-### [[Continuous Integration Mac OS X Snow Leopard Setup|continuous_integration/mac_os_x_snow_leopard_setup]]
-
-### [[Continuous Integration Mac OS X Yosemite Setup|continuous_integration/mac_os_x_yosemite_setup]]
-
-## Historical
 
 The old discussion on [[Autobuilder requirements|continuous_integration/autobuilder_requirements]] lists requirements for the new autobuilder.
