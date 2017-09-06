@@ -57,6 +57,10 @@ create jenkins user
 
     adduser --system --create-home --home-dir /var/lib/jenkins/ jenkins
 
+add user to mock group
+
+    usermod -a -G mock jenkins
+
 ensure /opt is setup correctly to allow toolchains to be built on the node 
 
     mkdir -p /opt/netsurf
@@ -77,6 +81,10 @@ copy .ssh/id\_rsa.pub from worker to jenkins master node and append to /home/net
 get jenkins slave jar
 
     wget http://ci.netsurf-browser.org/jenkins/jnlpJars/slave.jar
+
+initialise mock environment
+
+    mock --init
 
 exit jenkins user shell
 
