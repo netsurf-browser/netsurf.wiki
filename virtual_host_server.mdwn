@@ -1,6 +1,6 @@
 [[!meta title="Virtual Host Server"]]
 [[!meta author="Kyllikki"]]
-[[!meta date="2016-01-08T11:57:28Z"]]
+[[!meta date="2017-09-06T11:57:28Z"]]
 
 
 [[!toc]] The system providing the
@@ -21,10 +21,15 @@ If you are creating a new Debian box there is a helper script (new-stretch-vps.s
 
 for example:
 
-    new-stretch-vps.sh ${VDSNAME}
+    new-stretch-vps.sh ciworker19
 
-will create a system named ciworker18 with 40G of disc and 512MB of
+will create a system named ciworker19 with 40G of disc and 512MB of
 memory with the Debian stretch boot iso connected to the cdrom drive.
+
+The bridge interface MAC address should be edited to something like 0e:00:00:00:01:xx
+
+    virsh edit ${VDSNAME}
+
 
 ### Fedora
 

@@ -12,14 +12,14 @@
 
 use text mode to install fedora
 
-    1 Language settings to English/UK
-    2 Time settings to Europe/London
-    3 Installation source to local media
-    4 Software selection to fedora server edition
-    5 Installation destination to virtual disc, whole disc, standard partition layout
-    6 Network config to wired (ens3)
-    7 root password to netsurf ci worker default
-    8 create netsurf user
+  1 Language settings to English/UK
+  2 Time settings to Europe/London
+  3 Installation source to local media
+  4 Software selection to fedora server edition
+  5 Installation destination to virtual disc, whole disc, standard partition layout
+  6 Network config to wired (ens3)
+  7 root password to netsurf ci worker default
+  8 create netsurf user
 
 Once install is completed virtual server will power off
 

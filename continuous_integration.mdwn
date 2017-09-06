@@ -83,8 +83,8 @@ The old discussion on [[Autobuilder requirements|continuous_integration/autobuil
 
 Obsolete slave setups:
 
-    - [[Debian 8 (Jessie) Setup|continuous_integration/debian_jessie_setup]]
-    - [[Debian 7 (Wheezy) Setup|continuous_integration/debian_wheezy_setup]]
-    - [[Fedora 25 Setup|continuous_integration/fedora_25_setup]]
+  - [[Debian 8 (Jessie) Setup|continuous_integration/debian_jessie_setup]]
+  - [[Debian 7 (Wheezy) Setup|continuous_integration/debian_wheezy_setup]]
+  - [[Fedora 25 Setup|continuous_integration/fedora_25_setup]]
 
 
