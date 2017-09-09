@@ -1,25 +1,31 @@
 [[!meta title="Developer Weekend (September 2017)"]]
 [[!meta author="Daniel Silverstone"]]
-[[!meta date="2017-09-09 12:00:00"]]
+[[!meta date="2017-09-00 17:30:00"]]
 
 [[!toc]]
 
 Attendees
 =========
 
-* John-Mark Bell
 * Michael Drake
 * Vincent Sanders
 * Daniel Silverstone
-* Chris Young
 
 Apologies
 =========
 
+* John-Mark Bell
+* Chris Young
 
 Topics
 ======
 
+* Logging merge for main NetSurf
+    * nslog needs `extern C` stuff
+    * Add verbose and normal logging options
+    * Documentation needs adding
+* Triage of bug tracker to generate further topics for Saturday
+* Discussion around forms, removing gadgets, etc.
 
 Frontends
 =========
