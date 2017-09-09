@@ -21,10 +21,29 @@ Topics
 ======
 
 * Logging merge for main NetSurf
-    * nslog needs `extern C` stuff
-    * Add verbose and normal logging options
-    * Documentation needs adding
+    * Daniel added verbose and normal logging options
+    * Vince added documentation for nslog in netsurf
+    * Vince fixed a whole pile of horrible compile problems with nslog on atari etc.
+    * Daniel fixed the test suite to work with the new logging options
 * Triage of bug tracker to generate further topics for Saturday
+    * Daniel fixed [`#2549`](http://bugs.netsurf-browser.org/mantis/view.php?id=2549)
+    * Daniel reviewed [`#2537`](http://bugs.netsurf-browser.org/mantis/view.php?id=2537)
+      and decided that it wasn't worth trying to fix now.  It's reported against
+      3.6, the reported issue is fixed, but the underlying inability to interact
+      with buttons is not.
+    * Daniel and vince reviewed [`#2555`](http://bugs.netsurf-browser.org/mantis/view.php?id=2555)
+      and decided François had already fixed it.
+    * Daniel reviewed [`#2544`](http://bugs.netsurf-browser.org/mantis/view.php?id=2544)
+      and decided it had always worked, closed it can't reproduce.
+    * Daniel tried to reproduce [`#2532`](http://bugs.netsurf-browser.org/mantis/view.php?id=2532)
+      but failed, so asked the submitter to try again.
+    * Daniel looked at:
+        * [`#2464`](http://bugs.netsurf-browser.org/mantis/view.php?id=2464)
+        * [`#2482`](http://bugs.netsurf-browser.org/mantis/view.php?id=2482)
+        * [`#2417`](http://bugs.netsurf-browser.org/mantis/view.php?id=2417)
+      and closed them unable-to-reproduce.
+    * Daniel reviewed [`#526`](http://bugs.netsurf-browser.org/mantis/view.php?id=526)
+      and assigned it to Michael
 * Discussion around forms, removing gadgets, etc.
 
 Frontends
