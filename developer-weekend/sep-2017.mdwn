@@ -46,6 +46,22 @@ Topics
       and assigned it to Michael
     * Vince reviewed [`#2550`](http://bugs.netsurf-browser.org/mantis/view.php?id=2550)
       and closed it unable-to-reproduce.
+    * Daniel and Vince worked through the following, closing most of them...
+        * [`#1885`](http://bugs.netsurf-browser.org/mantis/view.php?id=1885)
+		* [`#1886`](http://bugs.netsurf-browser.org/mantis/view.php?id=1886)
+		* [`#1889`](http://bugs.netsurf-browser.org/mantis/view.php?id=1889)
+		* [`#420`](http://bugs.netsurf-browser.org/mantis/view.php?id=420)
+		* [`#434`](http://bugs.netsurf-browser.org/mantis/view.php?id=434)
+	    * [`#518`](http://bugs.netsurf-browser.org/mantis/view.php?id=518) (Actually we resolved this one)
+		* [`#469`](http://bugs.netsurf-browser.org/mantis/view.php?id=469) (Actually we resolved this one)
+		* [`#520`](http://bugs.netsurf-browser.org/mantis/view.php?id=520) (Actually we resolved this one)
+		* [`#522`](http://bugs.netsurf-browser.org/mantis/view.php?id=522)
+		* [`#505`](http://bugs.netsurf-browser.org/mantis/view.php?id=505)
+	    * [`#1916`](http://bugs.netsurf-browser.org/mantis/view.php?id=1916) (We won'tfix'd this)
+        * [`#1907`](http://bugs.netsurf-browser.org/mantis/view.php?id=1907) (We trolled jmb)
+		* [`#1879`](http://bugs.netsurf-browser.org/mantis/view.php?id=1879) (Resolved)
+        * [`#485`](http://bugs.netsurf-browser.org/mantis/view.php?id=485)
+
 * Discussion around forms, removing gadgets, etc.
 
 Frontends
