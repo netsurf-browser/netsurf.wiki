@@ -44,6 +44,8 @@ Topics
       and closed them unable-to-reproduce.
     * Daniel reviewed [`#526`](http://bugs.netsurf-browser.org/mantis/view.php?id=526)
       and assigned it to Michael
+    * Vince reviewed [`#2550`](http://bugs.netsurf-browser.org/mantis/view.php?id=2550)
+      and closed it unable-to-reproduce.
 * Discussion around forms, removing gadgets, etc.
 
 Frontends
