@@ -1,0 +1,41 @@
+[[!meta title="Developer Weekend (January 2018)"]]
+[[!meta author="Daniel Silverstone"]]
+[[!meta date="2018-01-19 20:00:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+* John-Mark Bell
+
+Apologies
+=========
+
+* Chris Young
+
+Topics
+======
+
+* Form support in `libdom`
+* Layout stuff (but not text)
+* CSS Media Queries
+* Examine the state of Sven's branch
+* Consider merging Sprow's patches?
+* Moar JavaScript.
+* New Cookies RFC
+
+
+Bug fixes
+=========
+
+
+Next time
+=========
+
+We have chosen the next developer weekend to be 21/22 April.
+It shall be at Males Close.
+
