@@ -28,10 +28,47 @@ Topics
 * Moar JavaScript.
 * New Cookies RFC
 
+Activity
+========
 
-Bug fixes
+Daniel
+------
+
+* Began creation of `HTMLFormControlsCollection` and `RadioNodeList` for
+  libdom.
+* Reached a stopping point on that, asked jmb to review.
+
+Michael
+-------
+
+* Helped John-Mark with `#2534`
+* Attempted to sort a layout issue `#2561`
+
+John-Mark
+---------
+
+* Fixed/Triaged a number of issues: `#2580` `#2586` `#2579` `#2570` `#2566` `#2534`
+* Closed `#1907`
+* These covered such things as:
+    * Reviewing and merging the SpriteExt change
+    * rsvg colour conversion
+    * jpeg CMYK and YCCK colourspace conversions
+    * Memory leak in the cache.
+    * Bison-related insanity in `nsgenbind`
+    * Fixed issue with clicking _back_ on newly minted browser windows.
+* Also flex-related warning fix in `libnslog`
+
+Vincent Sanders
+---------------
+
+* Much work on `libnspdf`
+* CI
+
+Frontends
 =========
 
+We revisited the decisions made in [September](../sep-2017/#index4h1) and
+decided they're all good so we're not changing them for now.
 
 Next time
 =========
