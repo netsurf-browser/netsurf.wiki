@@ -42,7 +42,8 @@ Michael
 -------
 
 * Helped John-Mark with `#2534`
-* Attempted to sort a layout issue `#2561`
+* Fixed layout crash `#2561`
+* Added LibNSLog support to LibCSS, currently on a branch.
 
 John-Mark
 ---------
