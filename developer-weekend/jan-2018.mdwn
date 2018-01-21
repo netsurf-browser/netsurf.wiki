@@ -37,6 +37,7 @@ Daniel
 * Began creation of `HTMLFormControlsCollection` and `RadioNodeList` for
   libdom.
 * Reached a stopping point on that, asked jmb to review.
+* Daniel read a lot about forms
 
 Michael
 -------
@@ -44,6 +45,7 @@ Michael
 * Helped John-Mark with `#2534`
 * Fixed layout crash `#2561`
 * Added LibNSLog support to LibCSS, currently on a branch.
+* Fixed some warnings in the framebuffer frontend
 
 John-Mark
 ---------
@@ -58,12 +60,15 @@ John-Mark
     * Bison-related insanity in `nsgenbind`
     * Fixed issue with clicking _back_ on newly minted browser windows.
 * Also flex-related warning fix in `libnslog`
+* RuFL logging enablement and verbosity
+* Also closed `#2266`
 
 Vincent Sanders
 ---------------
 
 * Much work on `libnspdf`
 * CI
+* Discussion of Omnibox.
 
 Frontends
 =========
