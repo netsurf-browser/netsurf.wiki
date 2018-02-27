@@ -28,11 +28,15 @@ Libraries
 ---------
 
 Make/install buildsystem first!
+Build in this approx order:
+buildsystem, libnslog, libnspsl, libnsgif, libnsbmp, libwapcaplet, libparserutils, libhubbub, libdom, libcss, libsvgtiny, libnsutils, libutf8proc
 
 Clone and build the libraries with:
 
-`make HOST=m68k-unknown-amigaos`  
-`sudo make HOST=m68k-unknown-amigaos install`
+`make HOST=m68k-unknown-amigaos PREFIX=/opt/netsurf/m68k-unknown-amigaos/env`  
+`sudo make HOST=m68k-unknown-amigaos PREFIX=/opt/netsurf/m68k-unknown-amigaos/env install`
+
+Finally build nsgenbind for the host, not for OS3.  It will install in /opt/netsurf/bin, add that to the path so make will find it later, or symlink /usr/bin/nsgenbind.
 
 NetSurf
 -------
