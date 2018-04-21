@@ -1,0 +1,73 @@
+[[!meta title="Developer Weekend (April 2018)"]]
+[[!meta author="Vincent Sanders"]]
+[[!meta date="2018-04-21 14:00:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+
+Apologies
+=========
+
+* John-Mark Bell
+* Chris Young
+
+Topics
+======
+
+* Form support in `libdom`
+* CSS Media Queries
+* Frontend fixes
+* Examine the state of Sven's branch
+* Moar JavaScript.
+
+Activity
+========
+
+Bug Triage
+----------
+
+We went through all "new" bugs and triaged them
+
+Resolved:
+
+* [2311](http://bugs.netsurf-browser.org/mantis/view.php?id=2311) resolved
+* [2312](http://bugs.netsurf-browser.org/mantis/view.php?id=2312) resolved
+* [2536](http://bugs.netsurf-browser.org/mantis/view.php?id=2536) resolved
+* [2546](http://bugs.netsurf-browser.org/mantis/view.php?id=2546) wontfix
+* [1885](http://bugs.netsurf-browser.org/mantis/view.php?id=1885) wontfix
+* [2587](http://bugs.netsurf-browser.org/mantis/view.php?id=2587) unreproducable
+
+Daniel
+------
+
+* Fixed [2588](http://bugs.netsurf-browser.org/mantis/view.php?id=2588) which was actually a deeper bug about missing dependancies in makefiles. Vince helped a bit.
+* Fixed 1958 from previous work.
+
+Michael
+-------
+
+
+
+Vincent Sanders
+---------------
+
+* CI add libnslog to coverity
+
+Frontends
+=========
+
+We revisited the decisions made in [January](../jan-2018/) and
+decided they're all good so we're not changing them for now.
+
+Next time
+=========
+
+We have chosen the next developer weekend to be September 7/8/9 2018.
+It shall be at Males Close.
+
