@@ -48,16 +48,26 @@ Daniel
 
 * Fixed [2588](http://bugs.netsurf-browser.org/mantis/view.php?id=2588) which was actually a deeper bug about missing dependancies in makefiles. Vince helped a bit.
 * Fixed 1958 from previous work.
+* Form work
+* Clean up resource file locations in source tree
 
 Michael
 -------
 
+* looked at some layout bugs
+* got css media queries branch up to date
 
+John-Mark Bell
+--------------
+
+* merged HSTS
 
 Vincent Sanders
 ---------------
 
 * CI add libnslog to coverity
+* Rationalised key:value file loading (used for messgaes)
+* Fixed GTK accelerators to use new key:value loading
 
 Frontends
 =========
@@ -68,6 +78,6 @@ decided they're all good so we're not changing them for now.
 Next time
 =========
 
-We have chosen the next developer weekend to be September 7/8/9 2018.
+We have chosen the next developer weekend to be July 28/29/30 2018.
 It shall be at Males Close.
 
