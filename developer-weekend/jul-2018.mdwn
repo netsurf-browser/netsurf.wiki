@@ -1,0 +1,63 @@
+[[!meta title="Developer Weekend (July 2018)"]]
+[[!meta author="Daniel Silverstone"]]
+[[!meta date="2018-07-28 12:00:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+
+Apologies
+=========
+
+* John-Mark Bell
+* Chris Young
+
+Topics
+======
+
+* Use `libnsfb` as a backing tool for SVG, thumbnailing, and Canvas rendering?
+* Revisit _old_ bugs on the tracker and close down stuff which is definitely
+  not happening.
+* Update CI to turn on santizers for builds on supported platforms.
+* Update CI to ensure `DEBUG` level _nslog_ stuff is compiled in for CI builds.
+
+Activity
+========
+
+Bug Triage
+----------
+
+
+Daniel
+------
+
+Michael
+-------
+
+* Helped on [[!bug 2606]]
+
+John-Mark Bell
+--------------
+
+
+Vincent Sanders
+---------------
+
+
+Frontends
+=========
+
+We revisited the decisions made in [January](../jan-2018/) and
+decided they're all good so we're not changing them for now.
+
+Next time
+=========
+
+We have chosen the next developer weekend to be October 26/27/28 2018.
+It shall be at _undisclosed location_.
+
