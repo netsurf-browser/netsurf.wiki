@@ -147,32 +147,32 @@ ensure you are at the commit from which you want to create the release
 Remember that if you are releasing X.Y then amiga calls that X.Y+1 so
 don't be confused and do update amiga stuff.
 
-check the resources for the frontends you are releasing are up to date
+check the resources for the frontends you are releasing are up to date:
 
 - Fatmessages copyright year
 
-    resources/FatMessages
+        resources/FatMessages
 
 - credits file copyright years (at a minimum)
 
-    resources/en/credits.html
-    resources/it/credits.html
-    resources/nl/credits.html
+        resources/en/credits.html
+        resources/it/credits.html
+        resources/nl/credits.html
     
 - licence file copyright years (at a minimum)
 
-    resources/en/licence.html
-    resources/it/licence.html
-    resources/nl/licence.html
+        resources/en/licence.html
+        resources/it/licence.html
+        resources/nl/licence.html
     
 - amiga readme copyright files
 
-    frontends/amiga/pkg/netsurf.readme
-    frontends/amiga/pkg/netsurf\_os3.readme
+        frontends/amiga/pkg/netsurf.readme
+        frontends/amiga/pkg/netsurf\_os3.readme
     
 - windows frontend installer
 
-    windows/res/installer.nsi
+        windows/res/installer.nsi
 
 Ensure the ca-bundle is updated
 
