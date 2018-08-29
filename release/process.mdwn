@@ -149,18 +149,29 @@ don't be confused and do update amiga stuff.
 
 check the resources for the frontends you are releasing are up to date
 
+- Fatmessages copyright year
+
+    resources/FatMessages
+
 - credits file copyright years (at a minimum)
+
     resources/en/credits.html
     resources/it/credits.html
     resources/nl/credits.html
+    
 - licence file copyright years (at a minimum)
+
     resources/en/licence.html
     resources/it/licence.html
     resources/nl/licence.html
+    
 - amiga readme copyright files
+
     frontends/amiga/pkg/netsurf.readme
     frontends/amiga/pkg/netsurf\_os3.readme
+    
 - windows frontend installer
+
     windows/res/installer.nsi
 
 Ensure the ca-bundle is updated
@@ -298,6 +309,10 @@ finally tag the branch for release
 make the distribution tarball and check its contents
 
     make dist
+
+The git-archive-all module is needed for the dist step from
+
+    https://github.com/Kentzo/git-archive-all
 
 Next do a dry run push
 
