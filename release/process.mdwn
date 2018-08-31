@@ -144,9 +144,6 @@ ensure you are at the commit from which you want to create the release
 
     git branch -vv
 
-Remember that if you are releasing X.Y then amiga calls that X.Y+1 so
-don't be confused and do update amiga stuff.
-
 check the resources for the frontends you are releasing are up to date:
 
 - Fatmessages copyright year
