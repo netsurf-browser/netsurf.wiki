@@ -190,6 +190,9 @@ update desktop/version.c to something like
 
 update frontends/amiga/version.c along the same lines
 
+    #define NETSURF_VERSION_MAJOR "3"
+    #define NETSURF_VERSION_MINOR_EXTERNAL "8"
+
 commit to the branch
 
     git commit -m 'Update version files for release'
