@@ -62,7 +62,7 @@ kinnison described five things that needed to be done:
 * events from the core browser window to frontends
 
 
-### Corewindow for browser window change requirements
+## Corewindow for browser window change requirements
 
 Everything except browser window has been moved over to corewindow.
 
@@ -89,6 +89,19 @@ Plan:
 So front ends will only know about scale for e.g. saying scale in the title
 bar.  All the complexity will move to browser_window.  (For now; we should
 be able to improve matters with the new layout engine.)
+
+## Javascript console
+
+currently console output gets NSLOG under netsurf context at INFO which is a pile of pants. Daniel thinks js console should be property on browser window
+
+* window needs to propogate html content pointer into console object
+* console should fire content message when logging
+* browser window should consume content message (bubbling as required)
+* browser window api extended to support reading and clearing console and injecting js commands to run
+
+subsequently add interface to frontends, possibly core window
+
+
 
 
 Activity
