@@ -162,6 +162,8 @@ Bug Triage
 
 * Group bug for line breaking issues is [[!bug 467]]
 * Addressed reported FTBFS error [[!bug 2627]]
+* Site about Death and Dying kills Netsurf [[!bug 2626]] investigated.
+  Opened [Duktape issue](https://github.com/svaarala/duktape/issues/1994).
 
 
 Daniel
