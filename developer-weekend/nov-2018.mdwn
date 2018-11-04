@@ -180,6 +180,7 @@ Vincent
 * fixup CI workers to be operational again
 * CI cpu worker (number 2) for armhf had an incompatible gcc installed causing link failiures and contaminating teh ccache with bad objects. attempted dist-upgrade and node has stopped responding altogether - needs physical intervention.
 * Added 401 handling to monkey
+* Added certificate handling to monkey
 * configured test.netsurf-browser.org and automated deployment with a CI job
 
 Frontends
@@ -191,6 +192,6 @@ decided they're all good so we're not changing them for now.
 Next time
 =========
 
-We have chosen the next developer weekend to be .
-It shall be at
+We have chosen the next developer weekend to be 15/16/17 Febuary 2019.
+It shall be at Males close
 
