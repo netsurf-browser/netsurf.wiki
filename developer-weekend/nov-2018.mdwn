@@ -178,7 +178,9 @@ Vincent
 -------
 
 * fixup CI workers to be operational again
-
+* CI cpu worker (number 2) for armhf had an incompatible gcc installed causing link failiures and contaminating teh ccache with bad objects. attempted dist-upgrade and node has stopped responding altogether - needs physical intervention.
+* Added 401 handling to monkey
+* configured test.netsurf-browser.org and automated deployment with a CI job
 
 Frontends
 =========
