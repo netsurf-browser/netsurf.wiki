@@ -34,6 +34,8 @@ The majority of the build slaves are provided by our own
 [[virtual host server|virtual_host_server]] excepting operating
 systems which cannot be virtualised (principally MAC OS X).
 
+### [[Debian 10 (Buster) Setup|continuous_integration/debian_buster_setup]]
+
 ### [[Debian 9 (Stretch) Setup|continuous_integration/debian_stretch_setup]]
 
 ### [[Fedora 26 Setup|continuous_integration/fedora_26_setup]]
