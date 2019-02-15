@@ -33,11 +33,13 @@ Within the fortnight we will:
 Topics
 ======
 
+* Daniel to sort wapcaplet dodginess with modern libcs/compilers.
 * Do the SoW from November
 * Attempt to correct the sanitize situation with libdom.  Failing that, disable
   the job
 * Bug Triage
 * Figure out why master branch packaging jobs are failing
+* Review framebuffer's feature set and decide on a battle plan
 
 
 Monkey
