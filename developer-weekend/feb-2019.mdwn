@@ -1,0 +1,88 @@
+[[!meta title="Developer Weekend (November 2018)"]]
+[[!meta author="Daniel Silverstone"]]
+[[!meta date="2019-02-15 21:00:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+
+Apologies
+=========
+
+* John-Mark Bell
+
+Statement of work (from November)
+=================================
+
+Within the fortnight we will:
+
+1. Have `monkeyfarmer` and `monkey-driver` updated to work with 401 and the
+   full feature set thus-far defined.
+2. Have a set of tests in the `netsurf-test` repository along with their
+   metadata.
+3. Have those tests aggregated during the build/install of the repo
+4. Have a CI job which downloads that aggregation, acquires a source-all
+   tarball, and builds monkey from that, running the driver across the test
+   set.
+
+Topics
+======
+
+* Do the SoW from November
+* Attempt to correct the sanitize situation with libdom.  Failing that, disable
+  the job
+* Bug Triage
+* Figure out why master branch packaging jobs are failing
+
+
+Monkey
+======
+
+Discussions
+===========
+
+Activity
+========
+
+Bug Triage
+----------
+
+Daniel
+------
+
+
+Michael
+-------
+
+
+Vincent
+-------
+
+
+Frontends
+=========
+
+## Atari
+
+If we do nothing about the toolchains soon, it'll be entirely demoted.
+
+## Cocoa
+
+Basically gone away
+
+## Otherwise...
+
+We revisited the decisions made in [September 2017](../sep-2017/#index4h1) and
+decided they're all good so we're not changing them for now.
+
+
+
+Next time
+=========
+
+__Dunno Yet__
