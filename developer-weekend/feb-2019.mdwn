@@ -103,9 +103,11 @@ Vincent
 -------
 
 * Updated all working toolchains (not atari) with new openssl/curl etc. 
-* fixed framebuffer install target to use install program and install messages file with the correct case. bug [2616](http://bugs.netsurf-browser.org/mantis/view.php?id=2616)
-* fixed bug [2468](http://bugs.netsurf-browser.org/mantis/view.php?id=2468) to get openbsd building framebuffer
+* fixed framebuffer install target to use install program and install messages
+  file with the correct case. [[!bug 2616]]
+* fixed bug [[!bug 2468]] to get openbsd building framebuffer
 * resolved package build faliures in CI
+* Added support to the CI for running the integration test suites.
 
 Frontends
 =========
