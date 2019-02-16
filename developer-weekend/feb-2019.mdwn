@@ -78,6 +78,10 @@ Michael
   * The commit message also helpfully explained all the remaining failures
     due to an issue in the perl test generator.
   * Merged the libdom fixes and discussed the perl stuff with Daniel.
+* Cleaned up the `netsurf-test` repo.
+* Wrote a bunch of automated NetSurf tests for `netsurf-test`.
+* Some minor fixes and tweaks to the monkey test runners.
+* Added bmp and ico to Monkey's mime hash.
 
 Vincent
 -------
