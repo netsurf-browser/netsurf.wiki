@@ -64,6 +64,7 @@ Daniel
   enables the `401LOGIN` support previously written in the `monkeyfarmer.py`
 * Added support for 401 in `monkey-driver.py` and wrote a `401login.yaml`
   to demonstrate
+* Perhaps fixed remaining issue with dom sanitize tests.
 
 Michael
 -------
