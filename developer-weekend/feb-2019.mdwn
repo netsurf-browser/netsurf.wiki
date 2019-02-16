@@ -65,7 +65,8 @@ Daniel
 * Added support for 401 in `monkey-driver.py` and wrote a `401login.yaml`
   to demonstrate
 * Perhaps fixed remaining issue with dom sanitize tests.
-* certificate for test.netsurf-browser.org
+* Issued certificate for test.netsurf-browser.org
+* Wrote `monkey-see-monkey-do` and associated index CGI in the tests
 
 Michael
 -------
