@@ -59,6 +59,9 @@ Daniel
 
 * Found and fixed issue with warning in wapcaplet.  Learned that `memcpy` has
   a return value.  Shocking!
+* Fixed a monkey `TEXT` plot call bug which was introducing spurious newlines
+  and also failing to render the limited text string properly.  This now
+  enables the `401LOGIN` support previously written in the `monkeyfarmer.py`
 
 Michael
 -------
