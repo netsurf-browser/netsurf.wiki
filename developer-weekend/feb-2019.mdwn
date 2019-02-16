@@ -54,6 +54,22 @@ Activity
 Bug Triage
 ----------
 
+* [[!bug 2595]] (Form button submission missing name/value) should be tackled
+  on Sunday
+* [[!bug 2558]] (Text area truncation/timeouts?) Possibly investigate adding
+  a test case for this.
+* [[!bug 2630]] (Dukky too verbose) will be solved by Daniel by rolling back
+  the warnings to debug level for now.  No movement on the github bug.
+* [[!bug 2629]] (Oddness in 50vh in css) assigned to Michael
+* Daniel closed the CMakeLists bugs WONTFIX
+* [[!bug 2617]] (LCC support in build system) assigned to Vince
+* [[!bug 2600]] (no username stuff?) closed can't reproduce
+* [[!bug 2531]] (Something minijemmish) closed no change required
+* [[!bug 1961]] (Something fragmented) michael had already fixed
+* [[!bug 2605]] (JPEG somesuch) michael closes because they've not reproduced
+* [[!bug 2599]] (svgtiny parsing) assigned to michael
+
+
 Daniel
 ------
 
