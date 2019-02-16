@@ -67,6 +67,7 @@ Daniel
 * Perhaps fixed remaining issue with dom sanitize tests.
 * Issued certificate for test.netsurf-browser.org
 * Wrote `monkey-see-monkey-do` and associated index CGI in the tests
+* Wrote an `image.cgi` which Michael might be able to use.
 
 Michael
 -------
