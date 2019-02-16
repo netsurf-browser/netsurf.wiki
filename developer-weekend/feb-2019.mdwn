@@ -1,6 +1,6 @@
-[[!meta title="Developer Weekend (November 2018)"]]
+[[!meta title="Developer Weekend (February 2019)"]]
 [[!meta author="Daniel Silverstone"]]
-[[!meta date="2019-02-15 21:00:00"]]
+[[!meta date="2019-02-16 10:00:00"]]
 
 [[!toc]]
 
@@ -57,6 +57,8 @@ Bug Triage
 Daniel
 ------
 
+* Found and fixed issue with warning in wapcaplet.  Learned that `memcpy` has
+  a return value.  Shocking!
 
 Michael
 -------
