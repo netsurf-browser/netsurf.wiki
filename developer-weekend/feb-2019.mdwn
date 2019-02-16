@@ -99,6 +99,7 @@ Basically gone away
 ### Framebuffer
 
 Keep as release but minimal feature additions:
+
 * corewindow for cookies etc.
 * language supprt LANGUAGE, LC_ALL, LC_MESSAGES, LANG split on : then _ to get langs and use as default Accept language
 * fontconfig
