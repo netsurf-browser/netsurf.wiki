@@ -68,6 +68,12 @@ Daniel
 Michael
 -------
 
+* Looked at libdom sanitiser failures.
+  * Found I'd already fixed all the issues with the actual libdom library
+    source on a branch.
+  * The commit message also helpfully explained all the remaining failures
+    due to an issue in the perl test generator.
+  * Merged the libdom fixes and discussed the perl stuff with Daniel.
 
 Vincent
 -------
