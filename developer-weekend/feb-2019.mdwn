@@ -62,6 +62,8 @@ Daniel
 * Fixed a monkey `TEXT` plot call bug which was introducing spurious newlines
   and also failing to render the limited text string properly.  This now
   enables the `401LOGIN` support previously written in the `monkeyfarmer.py`
+* Added support for 401 in `monkey-driver.py` and wrote a `401login.yaml`
+  to demonstrate
 
 Michael
 -------
