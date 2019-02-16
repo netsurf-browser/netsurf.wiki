@@ -100,7 +100,10 @@ Basically gone away
 We revisited the decisions made in [September 2017](../sep-2017/#index4h1) and
 decided they're all good so we're not changing them for now.
 
+Statement of work
+=================
 
+* Vince will add a webp core image handler using libwebp.
 
 Next time
 =========
