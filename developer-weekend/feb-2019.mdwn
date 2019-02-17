@@ -100,6 +100,8 @@ Daniel
 * Wrote `monkey-see-monkey-do` and associated index CGI in the tests
 * Wrote an `image.cgi` which Michael might be able to use.
 * Wrote an `env.cgi` for Vince to use.
+* Reworked dukky logging pathways, toned things down by default, added a
+  category for dukky, and got nsgenbind to use it all.
 
 Michael
 -------
