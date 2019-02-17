@@ -102,6 +102,7 @@ Daniel
 * Wrote an `env.cgi` for Vince to use.
 * Reworked dukky logging pathways, toned things down by default, added a
   category for dukky, and got nsgenbind to use it all.
+* Wrote a Makefile change for Vince
 
 Michael
 -------
@@ -131,6 +132,7 @@ Vincent
 * resolved package build faliures in CI
 * Added support to the CI for running the integration test suites.
 * added framebuffer language resource selection from environment.
+* Added webp support
 
 Frontends
 =========
