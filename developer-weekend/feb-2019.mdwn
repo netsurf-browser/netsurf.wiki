@@ -98,6 +98,10 @@ Michael
 * Wrote a bunch of automated NetSurf tests for `netsurf-test`.
 * Some minor fixes and tweaks to the monkey test runners.
 * Added bmp and ico to Monkey's mime hash.
+* Fixed HTML reflow triggered by HTML child objects to pass the correct
+  viewport height to layout.  Fixes bug [[!bug 2629]].  This has made the
+  content structure aware of viewport height.  (It was always aware of
+  viewport width.)
 
 Vincent
 -------
