@@ -40,7 +40,7 @@ Topics
 * Bug Triage
 * Figure out why master branch packaging jobs are failing
 * Review framebuffer's feature set and decide on a battle plan
-
+* Review Lars statement on netsurf and the ick project 
 
 Monkey
 ======
@@ -108,6 +108,7 @@ Vincent
 * fixed bug [[!bug 2468]] to get openbsd building framebuffer
 * resolved package build faliures in CI
 * Added support to the CI for running the integration test suites.
+* added framebuffer language resource selection from environment.
 
 Frontends
 =========
