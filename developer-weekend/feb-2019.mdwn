@@ -180,6 +180,8 @@ the next developer weekend…
     * Language support for resources (Vince)
     * Fontconfig (Vince)
     * Listing of compiled-in surfaces (Vince)
+* LibCSS
+    * Finish media queries (Michael)
 
 Things we might want to think about but are making no commitments on:
 
