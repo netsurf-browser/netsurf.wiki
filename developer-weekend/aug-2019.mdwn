@@ -1,0 +1,71 @@
+[[!meta title="Developer Weekend (August 2019)"]]
+[[!meta author="NetSurf Developers"]]
+[[!meta date="2019-08-01 10:00:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+
+Apologies
+=========
+
+* John-Mark Bell
+
+Outstanding work (from May)
+============================
+
+* Monkey
+    * Driver - capability to "Click" on a specified piece of text (Daniel)
+      (Basically a way to say click button FOO)
+* Framebuffer
+    * Language support for resources (Vince)
+    * Listing of compiled-in surfaces (Vince)
+
+Topics
+======
+
+
+Discussions
+===========
+
+
+Frontends
+=========
+
+
+Bug Triage
+==========
+
+
+Activity
+========
+
+Michael
+-------
+
+
+Daniel
+------
+
+
+Vince
+-----
+
+Statement of work
+=================
+
+If at all possible, we'd like to see some of the following addressed before
+the next developer weekend…
+
+
+
+Next time
+=========
+
+TBD
+
