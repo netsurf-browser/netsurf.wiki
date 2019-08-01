@@ -37,10 +37,19 @@ Discussions
 Frontends
 =========
 
+Coverity
+========
+
+We went over coverity output because we got upgraded.  Fixed a few items along
+the way.
 
 Bug Triage
 ==========
 
+Plenty of triage was done.  In addition, we fixed:
+
+* <https://bugs.netsurf-browser.org/mantis/view.php?id=2658>
+* <https://bugs.netsurf-browser.org/mantis/view.php?id=2617>
 
 Activity
 ========
@@ -48,13 +57,21 @@ Activity
 Michael
 -------
 
+* Much plotting and planning of libnslayout's text layout, with Daniel.
 
 Daniel
 ------
 
+* A number of bug fixes
+* Worked with Michael planning text layout
+* Acquired a polyfill for `Array.from()` and fixed `consoleFormatter`.
+* Fixed a typo (`BUTTOM`)
 
 Vince
 -----
+
+* Restored OpenBSD to functionality in the CI
+* Splitting up of `browser.c`
 
 Statement of work
 =================
