@@ -57,7 +57,11 @@ Activity
 Michael
 -------
 
+* Coverity fix for LibCSS that makes the select hash insertion at start of non-empty list code more readable.
+* Worked with Daniel on fixing NULL node hover crash on page with all content set to `visibility: hidden`.
 * Much plotting and planning of libnslayout's text layout, with Daniel.
+* Looked at browser window scale stuff with Vince and moved the scale handling for invalidate to the core, and updated the GTK front end.
+* Checked what's going on with Duktape, and there's a new release we should upgrade to.
 
 Daniel
 ------
