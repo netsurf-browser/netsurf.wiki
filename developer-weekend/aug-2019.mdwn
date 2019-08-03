@@ -94,6 +94,8 @@ Daniel
 * Added click support to monkey, monkeyfarmer, monkey-driver, and added a test
   to netsurf-test which will use it.
 * More robustification of the asyncio loop in monkeyfarmer.
+* Added additional intuitive nav to local history
+* Added a 'aborted-fetch' test (and fixed monkey_driver a bit)
 
 Vince
 -----
