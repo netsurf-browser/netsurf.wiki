@@ -68,6 +68,7 @@ Michael
 * Attempted to add support for core window `scroll_visible` to RISC OS front end.  (Still to be tested.)
   - It didn't compile, so built the RISC OS toolchain and SDK, and then fixed the compilation error.
 * Added support for scaling keyboard shortcuts to the Framebuffer front end.
+* Optimised libnsfb's xrgb8888 surface rendering using a neat trick from Adrian Lees.
 * Added support for scrolling core windows to the RISC OS front end.
 * Fixed the RISC OS core window get_window_dimensions to handle toolbar height.
 * Made all the core window callbacks return nserror instead of void.
