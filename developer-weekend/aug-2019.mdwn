@@ -62,9 +62,11 @@ Michael
 * Much plotting and planning of libnslayout's text layout, with Daniel.
 * Looked at browser window scale stuff with Vince and moved the scale handling for invalidate to the core, and updated the GTK front end.
 * Setting up of frameworks for new libparagraph stuff.
-* Updated duktape
+* Updated duktape to version 2.4.0.
 * Made local-history bitmaps scale with DPI
 * Made iframe test on <https://test.netsurf-browser.org/html/iframe.html>
+* Attempted to add support for core window `scroll_visible` to RISC OS front end.  (Still to be tested.)
+* Added support for scaling keyboard shortcuts to nsfb.
 
 Daniel
 ------
