@@ -21,7 +21,7 @@ Outstanding work (from May)
 
 * Monkey
     * Driver - capability to "Click" on a specified piece of text (Daniel)
-      (Basically a way to say click button FOO)
+      (Basically a way to say click button FOO) **DONE**
 * Framebuffer
     * Language support for resources (Vince)
     * Listing of compiled-in surfaces (Vince)
