@@ -98,6 +98,9 @@ Daniel
 * More robustification of the asyncio loop in monkeyfarmer.
 * Added additional intuitive nav to local history
 * Added a 'aborted-fetch' test (and fixed monkey_driver a bit)
+* Migrated the callback for auth/ssl from llcache through hlcache to the users
+  of the hlcache.  It should be functionally equivalent (except sub-fetches
+  no longer prompt but instead automatically fail like in other browsers).
 
 Vince
 -----
