@@ -87,6 +87,9 @@ Required packages:
     gperf
     rsync
     openjdk
+    vim-console
+
+vim-console is required for the xxd tool
 
 ### config
 

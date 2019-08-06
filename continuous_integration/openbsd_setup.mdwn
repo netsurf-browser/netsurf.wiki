@@ -80,8 +80,11 @@ Ensure all ports were added in the install or mess with ports as needed
     pkg_add -v rsync-3.1.2p0-iconv git check doxygen
     pkg_add -v gperf flex bison gtk+2 png jpeg
     pkg_add -v wget curl bash gmake p5-HTML-Parser
+    pkg_add -v vim-8.0.0388-no_x11-lua
 
 for historical reasons link gflex to flex in /usr/bin
+
+The VIM package is necessary to install the xxd tool
 
 ### config
 
