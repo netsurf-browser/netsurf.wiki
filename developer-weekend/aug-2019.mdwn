@@ -129,6 +129,9 @@ Daniel
   `browser_window`
 * Tracked down a strange behaviour and discovered we didn't handle `PAUSED`
   coming out when we tried to finish the parse.  Added a fix for that.
+* Added internal navigation concept to `browser_window` and migrated the
+  login handling inside it, using Vince's new auth query support in the `about:`
+  fetcher.
 
 Vince
 -----
