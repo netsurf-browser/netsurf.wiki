@@ -85,7 +85,7 @@ Bug Triage
 * [[!bug 2708]] - Assigned to Vince - WIN32
 * [[!bug 2713]] - Closed, sent user to dev ML or IRC
 * [[!bug 2652]] - Assigned to Michael - Layout - Likely to be LONG TIME
-* [[!bug 2688]] - Assigned to Michael - Layout
+* [[!bug 2688]] - Assigned to Michael - Layout - Responded; needs CSS opacity support, which needs compositing.
 * [[!bug 2694]] - Updated with notes, left acknowledged but unassigned
 * [[!bug 2695]] - Resolved/Fixed thanks to Vince's new GTK UX
 * [[!bug 2689]] - Assigned to Michael - Layout
