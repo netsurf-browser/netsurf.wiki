@@ -54,10 +54,10 @@ Topics
     * Look at [[!bug 2686]] [[!bug 2701]] (WebP in SDK)
 
 * Reviews
-    * Go over GTK frontend changes
-    * Fetcher/Cache hacking regarding file/data/resources/etc
+    * Go over GTK frontend changes **DONE**
+    * Fetcher/Cache hacking regarding file/data/resources/etc **DONE**
     * Look over the generic error internal query page work
-    * Check over the mouse input handler rework
+    * Check over the mouse input handler rework **DONE**
 
 * Consider the pathway to 3.10/4.0
 
@@ -107,7 +107,7 @@ Daniel
 Vince
 -----
 
-
+* [[!bug 2720]] - Implemented feature request of closing tabs with middle click
 
 
 Statement of work
