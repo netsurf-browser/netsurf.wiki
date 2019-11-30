@@ -49,9 +49,9 @@ Topics
 
 * Bug triage
     * Do general triage
-    * Specifically address [[!bug 2686]] (NetSurf on RISC OS keeps crashing in
+    * Specifically address [[!bug 2682]] (NetSurf on RISC OS keeps crashing in
       curl-ares)
-    * Look at [[!bug 2701]] (WebP in SDK)
+    * Look at [[!bug 2686]] [[!bug 2701]] (WebP in SDK)
 
 * Reviews
     * Go over GTK frontend changes
@@ -77,6 +77,20 @@ Coverity
 
 Bug Triage
 ==========
+
+* [[!bug 2719]] - 3DES and friends -- What do we do about this?
+* [[!bug 2705]] - Assigned to Michael - Layout
+* [[!bug 2649]] - Assigned to Vince - WIN32
+* [[!bug 2709]] - Assigned to Vince - WIN32
+* [[!bug 2708]] - Assigned to Vince - WIN32
+* [[!bug 2713]] - Closed, sent user to dev ML or IRC
+* [[!bug 2652]] - Assigned to Michael - Layout - Likely to be LONG TIME
+* [[!bug 2688]] - Assigned to Michael - Layout
+* [[!bug 2694]] - Updated with notes, left acknowledged but unassigned
+* [[!bug 2695]] - Resolved/Fixed thanks to Vince's new GTK UX
+* [[!bug 2689]] - Assigned to Michael - Layout
+* [[!bug 2703]] - Daniel added a note, but we're leaving it unassigned
+* [[!bug 2710]] - This appears to be a RISC OS font problem, Michael to respond
 
 
 Activity
