@@ -42,13 +42,13 @@ Topics
 ======
 
 * Goals for the weekend
-    * Complete the multi-site parallel test stuff that Vince has started
+    * Complete the multi-site parallel test stuff that Vince has started **DONE**
     * Migrate SSL certification ownership to the llcache and at least block out
       the padlock work
     * Resolve new Debian packaging and upload
 
 * Bug triage
-    * Do general triage
+    * Do general triage **DONE**
     * Specifically address [[!bug 2682]] (NetSurf on RISC OS keeps crashing in
       curl-ares)
     * Look at [[!bug 2686]] [[!bug 2701]] (WebP in SDK) **DONE** Daniel updated
