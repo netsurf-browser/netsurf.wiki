@@ -117,11 +117,15 @@ Daniel
 * Added catchup support so that new users get the certs too
 * Added support for serialising and deserialising the certificate chains
   so that persistent https data retains its chain for use.
+* Did a bunch of toolchain updates
+* Did a bunch of `rr` and fixed some leaks in `box_construct.c`
 
 Vince
 -----
 
 * [[!bug 2720]] - Implemented feature request of closing tabs with middle click
+* Finished extended internet test badgering including full reorganisation of
+  the monkey-tests tree.
 
 
 Statement of work
