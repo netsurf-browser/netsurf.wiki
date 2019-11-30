@@ -54,10 +54,10 @@ Topics
     * Look at [[!bug 2686]] [[!bug 2701]] (WebP in SDK)
 
 * Reviews
-    * Go over GTK frontend changes **DONE**
-    * Fetcher/Cache hacking regarding file/data/resources/etc **DONE**
-    * Look over the generic error internal query page work
-    * Check over the mouse input handler rework **DONE**
+    * Go over GTK frontend changes **DONE** As a group
+    * Fetcher/Cache hacking regarding file/data/resources/etc **DONE** As a group
+    * Look over the generic error internal query page work **DONE** Daniel checked it
+    * Check over the mouse input handler rework **DONE** As a group
 
 * Consider the pathway to 3.10/4.0
 
@@ -96,6 +96,8 @@ Bug Triage
 Activity
 ========
 
+Mostly individual activity here
+
 Michael
 -------
 
@@ -103,6 +105,10 @@ Michael
 Daniel
 ------
 
+* Added support for storing SSL certificates onto the llcache objects
+* Added catchup support so that new users get the certs too
+* Added support for serialising and deserialising the certificate chains
+  so that persistent https data retains its chain for use.
 
 Vince
 -----
@@ -120,6 +126,6 @@ the next developer weekend…
 Next time
 =========
 
-* Cambridge.
-* 30 Nov / 1 Dec.
+* ???
+* ???
 * Consider extending either side, depending on holidays.
