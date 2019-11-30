@@ -51,7 +51,8 @@ Topics
     * Do general triage
     * Specifically address [[!bug 2682]] (NetSurf on RISC OS keeps crashing in
       curl-ares)
-    * Look at [[!bug 2686]] [[!bug 2701]] (WebP in SDK)
+    * Look at [[!bug 2686]] [[!bug 2701]] (WebP in SDK) **DONE** Daniel updated
+      toolchains
 
 * Reviews
     * Go over GTK frontend changes **DONE** As a group
