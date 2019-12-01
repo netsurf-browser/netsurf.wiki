@@ -119,6 +119,8 @@ Daniel
   so that persistent https data retains its chain for use.
 * Did a bunch of toolchain updates
 * Did a bunch of `rr` and fixed some leaks in `box_construct.c`
+* Did a bunch of `rr` and tracked down a breakage in libcss when faced with
+  an incomplete ruleset inside a media query block. (Michael helped)
 
 Vince
 -----
