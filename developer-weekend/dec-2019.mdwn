@@ -50,7 +50,7 @@ Topics
 * Bug triage
     * Do general triage **DONE**
     * Specifically address [[!bug 2682]] (NetSurf on RISC OS keeps crashing in
-      curl-ares)
+      curl-ares) **We looked, we couldn't work out what it was**
     * Look at [[!bug 2686]] [[!bug 2701]] (WebP in SDK) **DONE** Daniel updated
       toolchains
 
