@@ -16,15 +16,16 @@ Outstanding work (from December)
 ============================
 
 * General
-    * Implement any appropriate auto fill auth handlers
-    * Continue styling the generated query pages.
+    * Implement any appropriate auto fill auth handlers **IGNORING**
+    * Continue styling the generated query pages. (Michael)
     * Review TODOs.
 * Framebuffer
-    * Language support for resources (Vince)
+    * Language support for resources (Vince) **SHITCANNED**
     * Listing of compiled-in surfaces (Vince)
 * Internationalisation
     * Translations of all messages for the SSL/privacy internal query page.
     * Translations of all messages for the authentication internal query page.
+    * Short of finding a native speaker there's not a lot we can do.  **Nothing**
 * Text layout
   - Continue implementing. (Michael)
 * Release 3.10
@@ -32,10 +33,22 @@ Outstanding work (from December)
     * And then do Debian package releases, including removing framebuffer
       from Debian.
 * Events
-    * Michael to do more UI event support in NetSurf
+    * Michael to do more UI event support in NetSurf **SHITCANNED**
 
-Topics
-======
+Pathway to 3.10
+===============
+
+* Completion of MVP for page info core window (Michael to work on this)
+* DER exfiltration and SSL Certificate viewer `about:certificate` (Vince)
+* Completion of integration of that into GTK and RISC OS frontends, with others
+  being given at least two weeks to integrate before they cease blocking.
+  (Assigned to Vince)
+* At least some attention given to GTK focus issues (Daniel to complete this)
+* Review styling for internal pages. (Assigned to Michael)
+* Listing compiled-in surfaces for nsfb (Assigned to Vincent)
+* [[!bug 2650]] Inappropriate error message (Assigned to Vincent)
+* [[!bug 2722]] GTK3 UI vertical scrollbar wrong (Assigned to Vincent)
+* [[!bug 2721]] Bizarre corners on download box in highdpi (Assigned to Michael)
 
 Bug Triage
 ==========
@@ -63,19 +76,12 @@ Bug Triage
 * [[!bug 2736]] - Assigned to Daniel
 * [[!bug 2620]] - Assigned to Vincent
 
-Pathway to 3.10
-===============
+Topics
+======
 
-* Completion of MVP for page info core window (Assigned to Vince, Michael to
-  help)
-* Completion of integration of that into GTK and RISC OS frontends, with others
-  being given at least two weeks to integrate before they cease blocking.
-  (Assigned to Vince)
-* At least some attention given to GTK focus issues (Assigned to Vince, Daniel
-  to assist)
+* We need a discussion about framebuffer, but won't block 3.10 mostly
 * See if we can exfiltrate better SSL session error information such as a lack
   of cipher list overlap. [[!bug 2719]] (Assigned to Daniel)
-* Verify webp on riscos, disable if too buggy  (Assigned to Michael)
 
 Activity
 ========
