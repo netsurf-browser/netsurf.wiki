@@ -99,7 +99,7 @@ Daniel
   content state machine when async scripts completed after `dom_to_box` had
   finished.  Fixed that.
 * Went through [[!bug 2736]] and fixed the tests to use `__func__` instead.
-
+* Updated the SDK for iconv and curl versions
 
 
 Vince
