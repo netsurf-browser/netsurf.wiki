@@ -89,8 +89,11 @@ Michael
 Daniel
 ------
 
-TODO: Look at 2702
-TODO: Look at 2736
+* Went through [[!bug 2702]] worked out that we weren't completing the
+  content state machine when async scripts completed after `dom_to_box` had
+  finished.  Fixed that.
+* Went through [[!bug 2736]] and fixed the tests to use `__func__` instead.
+
 
 
 Vince
