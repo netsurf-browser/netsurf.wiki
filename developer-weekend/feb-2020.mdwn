@@ -177,7 +177,9 @@ Daniel
 Vince
 -----
 
-
+* Various code cleanups
+* Reworked our entire certificate handling framework to use DER rather than
+  our cert_info structures
 
 
 Statement of work
