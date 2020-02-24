@@ -121,6 +121,7 @@ Michael
 * Added cookie manager API for setting search string.
 * Made the browser window cookie opener set the search term to the current
   URL's host.
+* Fixed six scan-build issues in libcss.
 
 Daniel
 ------
