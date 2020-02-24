@@ -182,6 +182,18 @@ Vince
 * Reworked our entire certificate handling framework to use DER rather than
   our cert_info structures
 
+Browsing Cache
+==============
+
+Running the long-internet test with disk cache on and javascript off, the
+disc cache ended up with:
+
+* 1 dblk 82 ish entries in there
+* 1 mblk
+* 227 m files ranging in size from just over 8k to just under 10k
+* 913 d files
+
+Daniel put a copy in his homedir on `ci`.
 
 Statement of work
 =================
