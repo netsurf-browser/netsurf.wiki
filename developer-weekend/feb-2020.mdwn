@@ -92,10 +92,11 @@ Michael
 -------
 
 * Converted NetSurf's README to Markdown.
-* Removed unused minimum GIF delay setting from front ends (RISC OS, Amiga,
-  GTK, Atari, Windows).
-* Removed unused minimum GIF delay option from Core settings.
-* Removed unused minimum GIF delay option from documentation.
+* Removed unused minimum GIF delay setting from:
+  - All the front ends that had settings code for the option:
+    (RISC OS, Amiga, GTK, Atari, Windows).
+  - Core options handling and tests.
+  - Settings documnetation.
 * Various constifications of parameters though APIs:
   - The `bw` in browser window URL access function.
   - The core window in the core window callback table's getters.
