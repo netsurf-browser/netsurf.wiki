@@ -172,7 +172,7 @@ Daniel
   is freed without actually passing through one of the finish states
 * Added surface enumeration to libnsfb
     * Added support to use that to nsfb
-
+* Fixed [[!bug 2650]] by making windows port not use `NoMemory` where inappropriate.
 
 Vince
 -----
