@@ -173,6 +173,7 @@ Daniel
 * Added surface enumeration to libnsfb
     * Added support to use that to nsfb
 * Fixed [[!bug 2650]] by making windows port not use `NoMemory` where inappropriate.
+* Added disc cache path as a core option and made monkey able to use it
 
 Vince
 -----
