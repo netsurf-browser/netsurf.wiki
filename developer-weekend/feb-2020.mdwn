@@ -205,5 +205,5 @@ the next developer weekend…
 Next time
 =========
 
-* February 21st to 24th (Fri through Monday) as a full 4 day event
-* Manchester, unless something changes.
+* May 22nd to 26th (Fri through Tuesday)
+* Remote / video conf / IRC.
