@@ -93,7 +93,8 @@ Mostly individual activity here
 Michael
 -------
 
-* 
+* Rebuild on Ubuntu 20.04 and fixed some new compiler warnings.
+* Fixed [[!bug 2748]]: Updated Hubbub to know about some more elements.
 
 Daniel
 ------
