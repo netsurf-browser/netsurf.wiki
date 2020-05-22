@@ -43,7 +43,7 @@ Pathway to 3.10
   * Monkey doesn't need it, excise from farmer and driver **DONE**
   * Remove cert_verify from the `gui_misc_table` **DONE**
   * Email to developer list to say this has been done and that frontends
-    will need to add padlock and page_info support
+    will need to add padlock and page_info support **DONE**
 * [[!bug 2752]] Building without openssl: acknowledged and assigned to Daniel. **DONE**
 * [[!bug 2754]] GTK history delete menu options: acknowledged and assigned to Daniel. **DONE**
 * [[!bug 2753]] RISC OS URL entry bug needs fixed.
