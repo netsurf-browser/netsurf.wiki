@@ -39,23 +39,23 @@ Ensure the ca-bundle is updated
 
     https://curl.haxx.se/docs/caextract.html
 
-create a branch releasing/\<version number\> and switch to it
+create a branch `releasing/<version number>` and switch to it
 
-    git branch releasing/3.8
-    git checkout releasing/3.8
+    git branch releasing/3.11
+    git checkout releasing/3.11
 
 update desktop/version.c to something like
 
     #include "testament.h"
     
-    const char * const netsurf_version = "3.8 (25th April 2016)";
+    const char * const netsurf_version = "3.11 (25th April 2016)";
     const int netsurf_version_major = 3;
-    const int netsurf_version_minor = 8;
+    const int netsurf_version_minor = 11;
 
 update frontends/amiga/version.c along the same lines
 
     #define NETSURF_VERSION_MAJOR "3"
-    #define NETSURF_VERSION_MINOR_EXTERNAL "8"
+    #define NETSURF_VERSION_MINOR_EXTERNAL "11"
 
 commit to the branch
 
@@ -73,12 +73,12 @@ ensure this shown the correct repo and the release tag something like
 
     [gitano] Welcome to the NetSurf Gitano instance.
     To ssh://nsgit@git.netsurf-browser.org/netsurf.git
-     * [new tag]         release/3.7 -> release/3.7
+     * [new tag]         release/3.11 -> release/3.11
 
 Next the branch must be merged back to master.
 
     git checkout master
-    git merge -s ours heads/releasing/3.7
+    git merge -s ours heads/releasing/3.11
 
 Then edit desktop/version.c and frontends/amiga/version.c ready for the next release cycle
 
@@ -87,8 +87,8 @@ Then edit desktop/version.c and frontends/amiga/version.c ready for the next rel
 
 Remove releasing branch
 
-    git branch -d releasing/3.8
-    Deleted branch releasing/3.8 (was 66fe825c8).
+    git branch -d releasing/3.11
+    Deleted branch releasing/3.11 (was 66fe825c8).
 
 finally push master
 

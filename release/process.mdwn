@@ -29,7 +29,7 @@ after the buildsystem.
 
 Delete the `public_suffix_list.dat` file and run make, this will cause a
 fresh copy to be downloaded and converted. You will need the correct
-perl modules installed for this step.
+perl modules installed for this step (at least debian package libidna-punycode-perl).
 
 The [[release process|release/corebuildsystem]] is then the same as
 any other module using the core buildsystem.

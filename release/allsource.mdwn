@@ -65,6 +65,8 @@ The modified submodules should then be added ready for commit
 
 ensure the component version in the Makefile has been updated
 
+Update the `ChangeLog.md` as appropriate with rease version numbers etc.
+
 finally tag the branch for release
 
     git tag -s -m 'Official Release' release/<version number>
