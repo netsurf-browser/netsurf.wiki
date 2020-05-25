@@ -80,9 +80,9 @@ Next the branch must be merged back to master.
     git checkout master
     git merge -s ours heads/releasing/3.11
 
-Then edit desktop/version.c and frontends/amiga/version.c ready for the next release cycle
+Then edit `desktop/version.c` , `frontends/amiga/version.c` and `utils/jenkins-build.sh` ready for the next release cycle
 
-    git add desktop/version.c frontends/amiga/version.c
+    git add desktop/version.c frontends/amiga/version.c utils/jenkins-build.sh
     git commit -m 'Update version for next development cycle'
 
 Remove releasing branch
