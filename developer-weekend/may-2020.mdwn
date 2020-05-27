@@ -37,7 +37,7 @@ Outstanding work (from Feb)
 Pathway to 3.10
 ===============
 
-* Complete RISC OS frontend support for pageinfo core window **DONE**
+* Complete RISC OS frontend support for pageinfo core window (vince) **DONE**
 * Add url to about:query/ssl to launch cert viewer (the link needs _blank) (Daniel) **DONE**
 * excise sslcert_viewer entirely (Daniel) **DONE**
   * Monkey doesn't need it, excise from farmer and driver **DONE**
@@ -299,7 +299,13 @@ Daniel
 Vince
 -----
 
-* 
+* Clean up text selection code
+* Implemenmt page infor core window for RISC OS
+* fix core window implementation incorrectly (re)opening windows on resize
+* fix [[!bug 2753]] and [[!bug 2762]]
+* Update release process on wiki
+* Release 3.10
+* Update issue tracker for release
 
 Statement of work
 =================
