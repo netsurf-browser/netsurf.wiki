@@ -1,0 +1,51 @@
+[[!meta title="Developer Weekend (Oct 2020)"]]
+[[!meta author="NetSurf Developers"]]
+[[!meta date="2020-10-22 09:00:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+
+Outstanding work (from May)
+===========================
+
+* General
+  - Forms cleanup.
+* Text layout
+  - Continue implementing.
+
+Still outstanding after October developer weekend.
+
+Activity
+========
+
+Mostly individual activity here
+
+Michael
+-------
+
+* Worked with Daniel on CSS `calc()` support in LibCSS.
+
+Daniel
+------
+
+* Worked with Michael on CSS `calc()` support in LibCSS.
+* Fixed GTK path plotter translation table. (Fixes svgtiny rendering offset.)
+* Fixed LibDOM fuzz testing issue.
+* Fixed various crashes from the long internet tests.
+
+Vince
+-----
+
+* Added support to LibSVGTiny for paths using arcs.
+* Added a chart renderer to NetSurf.
+
+Next time
+=========
+
+* Undecided.
