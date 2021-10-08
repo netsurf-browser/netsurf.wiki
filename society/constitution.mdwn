@@ -55,7 +55,7 @@ of the NetSurf Society.
 12. No less than two weeks will elapse between the calling of a meeting
     (either AGM or EGM) and the meeting taking place.
 13. Meetings may occur physically or in the IRC channel \#netsurf on the
-    Freenode IRC network.
+    Libera Chat IRC network.
 14. The Committee is elected at the AGM and the Committee Members serve
     the period starting immediately after the end of the AGM at which
     they were elected and ending at the end of the subsequent AGM.

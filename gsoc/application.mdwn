@@ -68,7 +68,7 @@ netsurf-dev@netsurf-browser.org
 
 ### IRC channel
 
-\#netsurf on FreeNode
+\#netsurf on Libera Chat
 
 ### Organization application template
 

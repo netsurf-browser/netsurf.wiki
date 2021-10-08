@@ -16,7 +16,7 @@ Expectations for communications
 -------------------------------
 
 The NetSurf team use IRC, so you will be expected to be on \#netsurf on
-Freenode and communicate there.
+Libera Chat and communicate there.
 
 Each week, (or more often if suitable) you are expected to send a report
 to your mentor indicating what you have achieved, what you intend to

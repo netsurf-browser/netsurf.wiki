@@ -15,7 +15,7 @@ General Information
 
 ### Before applying for a project
 
--   Join our IRC channel `#netsurf` on [Freenode](http://freenode.net/)
+-   Join our IRC channel `#netsurf` on Libera Chat
     and introduce yourself. Also, subscribe to the [developer mailing
     list](http://www.netsurf-browser.org/lists/netsurf-dev).
 -   Get up to speed with
