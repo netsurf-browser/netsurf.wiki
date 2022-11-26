@@ -62,7 +62,7 @@ Remaining work
 1. Maybe update generator to construct valid/invalid UNIT types for each property as a table for use later.
     * This would involve repeating the validation expressions present in `LENGTH_UNIT:()` in `properties.gen` or perhaps reworking that bit too.
     * This is probably an array, indexed by property, whose values are a bitfield of permitted unit types.
-    * > This was done after the hack weekend in [parse: properties: Add property-specific unit class masks](http://source.netsurf-browser.org/libcss.git/commit/?h=tlsa/calc&id=e2b4077eed0ad778847cd7b17406e8bf8b61a4ae).
+    * **Done**: This was done after the hack weekend in [parse: properties: Add property-specific unit class masks](http://source.netsurf-browser.org/libcss.git/commit/?h=tlsa/calc&id=e2b4077eed0ad778847cd7b17406e8bf8b61a4ae).
 2. Implementing the cascade
    * Mostly in the common code.
    * Should be able to type-check here (property-specific part).
