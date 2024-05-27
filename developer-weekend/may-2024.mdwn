@@ -70,7 +70,30 @@ Notes
 How to add `calc()` support for more properties
 -----------------------------------------------
 
+The "`length` or `auto`" properties will be simplest because they
+look like width, and will use the same common helper.
 
+1. NetSurf
+   * Search for where NetSurf uses the public getter API.
+   * Consider whether there are things being done with the value
+     that are more complex than the `calc()` code supports right
+     now. e.g. it has support for providing a reverence value to
+     use with percentages.
+2. LibCSS
+   * Decide on appropriate new getter API for the property.
+4. LibCSS
+   * Enable `calc()` for the property generator in `select_config.py`
+     * [example](https://source.netsurf-browser.org/libcss.git/diff/src/select/select_config.py?id=4db86b45b8b793bac0bcb06cf965cc0ff6d9277f)
+   * Re-run the generator: `make select_generator`
+   * Update the dispatch callback table entry implementation
+     of the property, to handle `calc()`.
+     * [example](https://source.netsurf-browser.org/libcss.git/diff/src/select/properties/width.c?id=21af02dda429eabec0562ff8ec8479660cd1c5d3)
+   * If it's not another "`length` or `auto`" property, helpers may need
+     writing
+     * [example](https://source.netsurf-browser.org/libcss.git/commit/?id=21af02dda429eabec0562ff8ec8479660cd1c5d3)
+   * Implement new getter API in `computed.c`.
+3. NetSurf
+   * Port to new getter API where appropriate.
 
 Other
 -----
