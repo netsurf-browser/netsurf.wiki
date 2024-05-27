@@ -102,7 +102,7 @@ likely all reasonable targets for first work
      - For "`length` or `auto`" properties this will likely
        be a new API with a `_px` suffix.
      - See `css_computed_width_px()` for an example.
-4. LibCSS
+3. LibCSS
    * Enable `calc()` for the property generator in `select_config.py`
      * [example](https://source.netsurf-browser.org/libcss.git/diff/src/select/select_config.py?id=4db86b45b8b793bac0bcb06cf965cc0ff6d9277f)
    * Re-run the generator: `make select_generator`
@@ -113,7 +113,7 @@ likely all reasonable targets for first work
      writing
      * [example](https://source.netsurf-browser.org/libcss.git/commit/?id=21af02dda429eabec0562ff8ec8479660cd1c5d3)
    * Implement new getter API in `computed.c`.
-3. NetSurf
+4. NetSurf
    * Port to new getter API where appropriate.
 
 Other
