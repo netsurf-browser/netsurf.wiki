@@ -64,6 +64,7 @@ Bugfixes
 
 * LibDOM
   - Fixed OOM in normalize
+  - Fixed a couple of spots where a `<tr>` didn't check it had a parent
 * NetSurf
   - IDNA encode and decode stack overruns
   - NSURL memory leak
