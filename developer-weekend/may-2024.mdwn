@@ -62,7 +62,18 @@ Corewindow
 Bugfixes
 --------
 
-* TODO
+* LibDOM
+  - Fixed OOM in normalize
+* NetSurf
+  - IDNA encode and decode stack overruns
+  - NSURL memory leak
+  - NSURL handling of failed IDNA decode
+  - Double free in colsan and rowspan fixed by value clamping (spec 4.9.11)
+  - Buffer overflow in monkey front end
+  - Reject URLs with invalid host components
+    - Fixed search from URLbar (if enabled)
+
+Squashed a bunch of warnings.
 
 Notes
 =====
@@ -73,11 +84,15 @@ How to add `calc()` support for more properties
 The "`length` or `auto`" properties will be simplest because they
 look like width, and will use the same common helper.
 
+Specifically all of `{min-,}{width,height}` and also all of
+`{margin-,}{top,bottom,left,right}` use the same helper and so are
+likely all reasonable targets for first work
+
 1. NetSurf
    * Search for where NetSurf uses the public getter API.
    * Consider whether there are things being done with the value
      that are more complex than the `calc()` code supports right
-     now. e.g. it has support for providing a reverence value to
+     now. e.g. it has support for providing a reference value to
      use with percentages.
 2. LibCSS
    * Decide on appropriate new getter API for the property.
