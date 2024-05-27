@@ -37,10 +37,11 @@ CSS `calc()`
     (The `length` or `auto` properties).
 * Decided to make LibCSS responsible for doing the conversion to
   device pixels.
-  - Previously LibCSS gave type, unit & length.
-  - Now you give LibCSS a unit conversion context, and available
-    width, and it returns the device pixels.
-  - Retain old API as `*_static` for when client needs raw values.
+  - Previously LibCSS returned type, unit & length (from
+    `css_computed_width()`). This remains unchanged.
+  - Now there is a new `css_computed_width_px()` API that you give
+    a unit conversion context, and available width. It returns
+    the width in device pixels.
 * NetSurf layout code updated to use new API as appropriate.
 * Finished updating LibCSS select code generator to handle the
   `calc()` stuff.
@@ -48,6 +49,7 @@ CSS `calc()`
 * Updated the "length or auto" helper function to handle `calc()`.
 * Updated the `width` property dispatch callback table implementations
   to handle `calc()`.
+* Updated `css_computed_width_px()` to perform the `calc()`.
 * Added LibCSS parse and selection tests.
 * Added NetSurf calc test HTML files.
 
@@ -97,6 +99,9 @@ likely all reasonable targets for first work
      use with percentages.
 2. LibCSS
    * Decide on appropriate new getter API for the property.
+     - For "`length` or `auto`" properties this will likely
+       be a new API with a `_px` suffix.
+     - See `css_computed_width_px()` for an example.
 4. LibCSS
    * Enable `calc()` for the property generator in `select_config.py`
      * [example](https://source.netsurf-browser.org/libcss.git/diff/src/select/select_config.py?id=4db86b45b8b793bac0bcb06cf965cc0ff6d9277f)
