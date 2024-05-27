@@ -1,0 +1,78 @@
+[[!meta title="Developer Weekend (May 2024)"]]
+[[!meta author="NetSurf Developers"]]
+[[!meta date="2024-05-27 10:15:00"]]
+
+[[!toc]]
+
+Attendees
+=========
+
+* Michael Drake
+* Vincent Sanders
+* Daniel Silverstone
+
+Activity
+========
+
+CSS `calc()`
+------------
+
+* Reviewed past work on `calc()`` from the hack weekends 4 and 2 years
+  ago.
+  - Parser was done.
+  - We had started working on the selection and computed style handling
+    for `calc()`. It was incomplete but some of the design work and
+    thinking that had gone into that gave us helpful steering.
+* Merged the `calc()` parsing.
+  - Some parse fixes.
+  - Made the cascade drop `calc()` values as "invalid".
+  - Added test cases.
+  - Now there is no change from the user POV (`calc()` unsupported),
+    but the `calc()` parse code gets exercised in NetSurf.
+* Incremental approach for supporting `calc()` in computed styles
+  decided.
+  - We implement for the `width` property first.
+  - We then introduce it property by property, starting with the
+    other properties with similar value types to `width`.
+    (The `length` or `auto` properties).
+* Decided to make LibCSS responsible for doing the conversion to
+  device pixels.
+  - Previously LibCSS gave type, unit & length.
+  - Now you give LibCSS a unit conversion context, and available
+    width, and it returns the device pixels.
+  - Retain old API as `*_static` for when client needs raw values.
+* NetSurf layout code updated to use new API as appropriate.
+* Finished updating LibCSS select code generator to handle the
+  `calc()` stuff.
+* Implement `calc()` value resolver.
+* Updated the "length or auto" helper function to handle `calc()`.
+* Updated the `width` property dispatch callback table implementations
+  to handle `calc()`.
+* Added LibCSS parse and selection tests.
+* Added NetSurf calc test HTML files.
+
+Corewindow
+----------
+
+* Make the core window use the global callback table rather than
+  passing front end corewindow callbacks to each individual core
+  init function (e.g. global history, local history, page info,
+  etc).
+
+Bugfixes
+--------
+
+* TODO
+
+Notes
+=====
+
+How to add `calc()` support for more properties
+-----------------------------------------------
+
+
+
+Other
+-----
+
+* TODO: Decide date for next time.
