@@ -60,6 +60,17 @@ Corewindow
   passing front end corewindow callbacks to each individual core
   init function (e.g. global history, local history, page info,
   etc).
+* Investigation into combining corewindow callbacks with browser window ones
+  e.g. for invalidate, `set_extent`, `set_scroll`, `get_scroll`
+  This has shown that currently corewindow and browser window scrolling
+  assumptions are completely different.
+  The browser window has no scroll objects associated with a "top level"
+  window (`scroll_x` and `scroll_y` are NULL at creation time and never set)
+  and instead relies on the gui to deal with scrolled coordinate offsets.
+  The core window implementations do not apply scroll offsets and the
+  core instead uses 'get_scroll'
+  This scroll situation would need resolving before futher consolidation
+  could occour between core and browser window callbacks.
 
 Bugfixes
 --------
