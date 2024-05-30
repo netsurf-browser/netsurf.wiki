@@ -5,7 +5,7 @@
 
 [[!toc]]
 
-## Debian 9 (Buster) OS install
+## Debian 10 (Buster) OS install
 
 ### amd64 VDS install from media
 
