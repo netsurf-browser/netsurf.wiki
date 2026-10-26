@@ -5,5 +5,5 @@
 
 [[!toc]]
 
-1.  REDIRECT [[Society/|society/]]
+1.  REDIRECT [Society/](society/)
 

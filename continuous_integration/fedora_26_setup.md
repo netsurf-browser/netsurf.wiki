@@ -8,7 +8,7 @@
 
 ### amd64 VDS install from media
 
-[[Virtual server setup|virtual_host_server]]
+[Virtual server setup](virtual_host_server)
 
 use text mode to install fedora
 

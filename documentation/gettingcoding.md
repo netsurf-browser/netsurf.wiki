@@ -151,5 +151,5 @@ username.
 
 All developers are encouraged to work in branches anyway, merging to
 `master` only when changes are ready for others to use. See the
-[[Git Cheat Sheet|documentation/gitcheatsheet]] for more help.
+[Git Cheat Sheet](documentation/gitcheatsheet) for more help.
 

@@ -75,13 +75,13 @@ The focus of this series will be on:
 We maintain a page for the forthcoming release listing specific issues
 for that release.
 
-Next release will be [[NetSurf_3.2|netsurf_3.2]]
+Next release will be [NetSurf_3.2](netsurf_3.2)
 
 Netsurf 4
 ---------
 
 The focus of this release will be a
-[[new layout engine|layout]]. The new layout engine
+[new layout engine](layout). The new layout engine
 will enable dynamic changes to pages such as `:hover`, reflowing for
 scrollbar insertion.
 
@@ -93,6 +93,6 @@ layout capabilities.
 
 ### Core features
 
--   [[New layout engine|layout]], capable of dynamic
+-   [New layout engine](layout), capable of dynamic
     changes
 

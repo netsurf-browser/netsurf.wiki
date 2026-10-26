@@ -9,7 +9,7 @@
 
 ### amd64 VDS install from media
 
-[[Virtual server setup|virtual_host_server]]
+[Virtual server setup](virtual_host_server)
 
 Install minimal system from netinst CD (attached when VDS is created on
 phoenix) Config options:
@@ -29,7 +29,7 @@ Once installed:
 
 ### arm64 VDS install
 
-[[ARM64 virtual server setup|virtual_host_server_arm64]]
+[ARM64 virtual server setup](virtual_host_server_arm64)
 
 Once installed:
 
@@ -194,7 +194,7 @@ reload config and restart openvpn
 This system is a dual core ARMv7 allwinner using the armhf ABI
 
 Used the install SD media from
-[[armbian|https://dl.armbian.com/bananapi/Debian_jessie_next.7z]]
+[armbian](https://dl.armbian.com/bananapi/Debian_jessie_next.7z)
 
 -   unzip and write raw file to full size SD card.
 
@@ -218,7 +218,7 @@ Once installed:
 
 This system is a quad core ARMv7 Broadcom using the armhf ABI
 
-Used install media from [[http://sjoerd.luon.net/posts/2015/02/debian-stretch-on-rpi2/ Sjored|http///sjoerd.luon.net/posts/2015/02/debian-stretch-on-rpi2/_sjored]]
+Used install media from [http://sjoerd.luon.net/posts/2015/02/debian-stretch-on-rpi2/ Sjored](http///sjoerd.luon.net/posts/2015/02/debian-stretch-on-rpi2/_sjored)
 
 -   unpack onto micro SD card with bmap-tools
 
@@ -248,7 +248,7 @@ Once installed:
 
 This system is a quad core ARMv7 allwinner H3 using the armhf ABI
 
-Use [[armbian||https://dl.armbian.com/orangepipc/Debian_jessie_default.7z]]
+Use [armbian](https://dl.armbian.com/orangepipc/Debian_jessie_default.7z)
 
 -   unpack image and write to micro SD card and configure as per banana pi
     instructions
@@ -277,7 +277,7 @@ Do a base OS install
 The recommended hostname for CI workers is "nsciworker17" this allows us
 to clearly identify CI worker nodes. Note historically we have used
 "cislave1" which has been objected to by several users. See
-[[changing hostname|https://wiki.debian.org/howto/changehostname_changing_hostname]] on how to achive this.
+[changing hostname](https://wiki.debian.org/HowTo/ChangeHostname) on how to achive this.
 
 On master jenkins use "manage nodes" to create new node. Ensure "remote
 fs root" is set to /var/lib/jenkins add variable JENKINS\_HOME set to
@@ -448,7 +448,7 @@ Do a basic OS install but \*not\* a CI worker setup.
 A recommended hostname for distcc worker is something like "cicpu0" this
 allows us to use systems as processing node for other purposes than just
 distcc in future. See debians
-[[changing hostname|https://wiki.debian.org/howto/changehostname_changing_hostname]] on how to achive this.
+[changing hostname](https://wiki.debian.org/HowTo/ChangeHostname) on how to achive this.
 
 The Netsurf repository has necessary updated packages in it and can be
 accessed by doing the following:

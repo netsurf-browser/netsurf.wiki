@@ -21,7 +21,7 @@ accept licence
 
 install java
 
-install [[https://www.macports.org/install.php Mac Ports|https///www.macports.org/install.php_mac_ports]]
+install [Mac Ports](https://www.macports.org/install.php)
 
 Update ports database ready for use
 

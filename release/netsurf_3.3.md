@@ -12,7 +12,7 @@ Important / Urgent
 ### Core
 
 -   Remove utils/container.{c|h}
--   [[LibCSS style sharing|libcss_style_sharing]]
+-   [LibCSS style sharing](libcss_style_sharing)
 -   Make NetSurf use core buildsystem
 -   fix css media queries
 

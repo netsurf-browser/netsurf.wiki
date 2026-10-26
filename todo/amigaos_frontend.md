@@ -141,7 +141,7 @@ for various discussion around this topic, as well as
 updates.
 
 NetSurf will now build for OS3. For a quick start on building NetSurf
-see [[OS3 build notes|documentation/buildingforamigaos]].
+see [OS3 build notes](documentation/buildingforamigaos).
 
 There are some outstanding known issues:
 

@@ -12,9 +12,9 @@ Important / Urgent
 ### Core
 
 -   <s>Remove utils/container.{c|h}</s>
--   [[LibCSS style sharing|libcss_style_sharing]]
+-   [LibCSS style sharing](libcss_style_sharing)
 -   Make NetSurf use core buildsystem
--   [[fix css media queries|css_media_queries]]
+-   [fix css media queries](css_media_queries)
 
 ### GTK
 

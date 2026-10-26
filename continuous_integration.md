@@ -31,35 +31,35 @@ keys/certificates are written to open-vpn-easy/keys and can be copied to teh cli
 ## Slave
 
 The majority of the build slaves are provided by our own
-[[virtual host server|virtual_host_server]] excepting operating
+[virtual host server](virtual_host_server) excepting operating
 systems which cannot be virtualised (principally MAC OS X).
 
-### [[Debian 10 (Buster) Setup|continuous_integration/debian_buster_setup]]
+### [Debian 10 (Buster) Setup](continuous_integration/debian_buster_setup)
 
-### [[Debian 9 (Stretch) Setup|continuous_integration/debian_stretch_setup]]
+### [Debian 9 (Stretch) Setup](continuous_integration/debian_stretch_setup)
 
-### [[Fedora 26 Setup|continuous_integration/fedora_26_setup]]
+### [Fedora 26 Setup](continuous_integration/fedora_26_setup)
 
-### [[OpenBSD Setup|continuous_integration/openbsd_setup]]
+### [OpenBSD Setup](continuous_integration/openbsd_setup)
 
-### [[FreeBSD Setup|continuous_integration/freebsd_setup]]
+### [FreeBSD Setup](continuous_integration/freebsd_setup)
 
-### [[Haiku Setup|continuous_integration/haiku_slave_setup]]
+### [Haiku Setup](continuous_integration/haiku_slave_setup)
 
-### [[Mac OS X Snow Leopard Setup|continuous_integration/mac_os_x_snow_leopard_setup]]
+### [Mac OS X Snow Leopard Setup](continuous_integration/mac_os_x_snow_leopard_setup)
 
-### [[Mac OS X Yosemite Setup|continuous_integration/mac_os_x_yosemite_setup]]
+### [Mac OS X Yosemite Setup](continuous_integration/mac_os_x_yosemite_setup)
 
 ## Network
 
 A VPN between the master node and all the build slaves provides a
 network where no machines are publicly accessible.
 
-A [[network map|continuous_integration/netsurf_ci_network_diagram.pdf]]
+A [network map](continuous_integration/netsurf_ci_network_diagram.pdf)
 has been produced to make visualising the private network easier.
 
 The network uses OpenVPN to create a LAN which other systems
-connect. The [[virtual host server|virtual_host_server]] instances are
+connect. The [virtual host server](virtual_host_server) instances are
 all bridged to the LAN on a single openVPN link. All the physical
 nodes for Mac OS X, armhf etc. are bridged via Vincents router through
 a single openvpn link. The scaleway and other nodes connect with
@@ -81,12 +81,12 @@ In addition ssh based tunnels are used to copy data between CI nodes.
 
 ## Historical
 
-The old discussion on [[Autobuilder requirements|continuous_integration/autobuilder_requirements]] lists requirements for the new autobuilder.
+The old discussion on [Autobuilder requirements](continuous_integration/autobuilder_requirements) lists requirements for the new autobuilder.
 
 Obsolete slave setups:
 
-  - [[Debian 8 (Jessie) Setup|continuous_integration/debian_jessie_setup]]
-  - [[Debian 7 (Wheezy) Setup|continuous_integration/debian_wheezy_setup]]
-  - [[Fedora 25 Setup|continuous_integration/fedora_25_setup]]
+  - [Debian 8 (Jessie) Setup](continuous_integration/debian_jessie_setup)
+  - [Debian 7 (Wheezy) Setup](continuous_integration/debian_wheezy_setup)
+  - [Fedora 25 Setup](continuous_integration/fedora_25_setup)
 
 

@@ -16,9 +16,9 @@ Prefix
 Depends on
 ----------
 
--   [[Module:utils/log|module/utils/log]]
--   [[Module:utils/messages|module/utils/messages]]
--   [[Module:utils/utils|module/utils/utils]]
+-   [Module:utils/log](module/utils/log)
+-   [Module:utils/messages](module/utils/messages)
+-   [Module:utils/utils](module/utils/utils)
 
 Description
 -----------
