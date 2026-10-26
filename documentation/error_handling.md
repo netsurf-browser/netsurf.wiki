@@ -27,5 +27,5 @@ If an error occurs during initialisation, in most cases exit immediately
 using die(), since this indicates that there is already insufficient
 memory, or a resource file is corrupted, etc.
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

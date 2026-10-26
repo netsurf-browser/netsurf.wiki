@@ -26,5 +26,5 @@ RISC OS
 |URL|-   <http://www.vigay.com/inet/inet_url.html>|
 |Nested WIMP|-   <http://www.ecs.soton.ac.uk/~jmb202/riscos/acorn/nested.html>|
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

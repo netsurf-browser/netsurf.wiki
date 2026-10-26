@@ -79,5 +79,5 @@ not handled event in brackets):
 -   accepting/rejecting edited text (any text accepted)
 -   informing about edit end (no action)
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

@@ -61,5 +61,5 @@ This is done to determine the static position.
 An additional pass after main layout positions and layouts all
 absolutely positioned boxes (see layout\_position\_absolute()).
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

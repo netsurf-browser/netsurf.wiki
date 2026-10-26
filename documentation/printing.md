@@ -56,5 +56,5 @@ order to do that you have to follow this steps:
 -   add handling of it to the switch in print\_make\_settings
 -   add the entry name to this document
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

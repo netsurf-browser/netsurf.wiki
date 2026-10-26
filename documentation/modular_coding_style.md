@@ -28,5 +28,5 @@ See the [Style
 Guide](http://www.netsurf-browser.org/developers/StyleGuide.pdf) for
 further information and examples.
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

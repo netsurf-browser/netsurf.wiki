@@ -36,5 +36,5 @@ The source is split at top level as follows:
 -   **riscos** -- RISC OS specific code
 -   **windows** -- Windows specific code
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

@@ -17,5 +17,5 @@ On RISC OS,
 set the working directory to a RAM disc, and run NetSurf. When it quits,
 dmalloc\_log will contain a list of unfreed blocks.
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

@@ -55,5 +55,5 @@ When this is completed it calls browser\_window\_recalculate\_frameset()
 which calculates the positions of each frame in pixels and calls
 gui\_window\_position\_frame() to position each one.
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

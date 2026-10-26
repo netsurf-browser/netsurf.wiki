@@ -27,5 +27,5 @@ Frames are implemented as a ScrolledWindow containing a Layout, which is
 then placed on the parent's Layout. This is also in
 gui\_create\_browser\_window().
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

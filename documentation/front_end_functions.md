@@ -72,5 +72,5 @@ quickly.
 
 It **must not** call any function in the core or non-platform code.
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

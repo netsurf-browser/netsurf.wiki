@@ -139,5 +139,5 @@ process is as follows:
 For examples of content type handlers, consult the image/ directory. The
 JPEG handler is fairly self-explanatory.
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 

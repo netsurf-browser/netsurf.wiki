@@ -3,7 +3,7 @@ Welcome to the NetSurf development wiki!
 Code Documentation
 ------------------
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 
 Development planning
 --------------------

@@ -76,5 +76,5 @@ OS machines, this is already a problem. If you want to make use of a new
 library, make sure it's not too huge, and that it doesn't depend on a
 dozen other libraries.
 
-[[!inline raw=yes pages="Documentation"]]
+[Documentation](documentation)
 
