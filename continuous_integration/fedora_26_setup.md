@@ -1,8 +1,3 @@
-[[!meta title="Continuous Integration worker Fedora 26 Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2017-09-06T09:44:14Z"]]
-
-
 ## Fedora 26 OS install
 
 ### amd64 VDS install from media

@@ -1,8 +1,3 @@
-[[!meta title="Documentation/Memory"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2010-03-01T02:56:01Z"]]
-
-
 This section describes
 memory management. See Error handling for how memory exhaustion is
 handled.

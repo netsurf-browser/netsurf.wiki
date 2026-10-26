@@ -1,8 +1,3 @@
-[[!meta title="Society/Members"]]
-[[!meta author="DanielSilverstone"]]
-[[!meta date="2013-07-20T09:58:57Z"]]
-
-
 Currently the Committee
 is:
 

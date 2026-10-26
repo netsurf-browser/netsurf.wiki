@@ -1,9 +1,3 @@
-[[!meta title="Continuous Integration Debian Buster Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2018-12-21T12:46:14Z"]]
-
-
-
 ## Debian 10 (Buster) OS install
 
 ### amd64 VDS install from media

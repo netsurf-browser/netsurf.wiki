@@ -1,8 +1,3 @@
-[[!meta title="Module:utils/findresource"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-01-09T22:37:11Z"]]
-
-
 Finds resource files in a
 list of locations.
 

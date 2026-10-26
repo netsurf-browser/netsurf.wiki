@@ -1,8 +1,3 @@
-[[!meta title="Documentation/Directory Structure"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2012-10-23T10:53:54Z"]]
-
-
 NetSurf's code is broadly
 split into two; core code, and front end code. All ports make use of the
 core code and each port has its own front end code.

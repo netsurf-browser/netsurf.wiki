@@ -1,8 +1,3 @@
-[[!meta title="Society/Constitution"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2009-07-08T14:55:53Z"]]
-
-
 This is the constitution
 of the NetSurf Society.
 

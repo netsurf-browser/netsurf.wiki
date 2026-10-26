@@ -1,9 +1,3 @@
-[[!meta title="Continuous Integration FreeBSD Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2014-12-21T02:25:02Z"]]
-
-
-
 Manual setup of FreeBSD 11.1
 ----------------------------
 

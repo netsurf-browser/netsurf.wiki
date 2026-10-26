@@ -1,9 +1,3 @@
-[[!meta title="Continuous Integration worker Fedora 25 Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2017-05-28T12:46:14Z"]]
-
-
-
 ## Fedora 25 OS install
 
 ### amd64 VDS install from media

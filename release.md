@@ -1,8 +1,3 @@
-[[!meta title="Released Versions"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2016-04-29T10:18:46Z"]]
-
-
 Release planning pages
 
 [Release Process](release/process)

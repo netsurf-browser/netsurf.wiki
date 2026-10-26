@@ -1,9 +1,3 @@
-[[!meta title="LibDOM/Events Support Status"]]
-[[!meta author="Struggleyb"]]
-[[!meta date="2009-08-14T09:08:39Z"]]
-
-
-
 Level 1
 -------
 

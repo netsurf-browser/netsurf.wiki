@@ -1,8 +1,3 @@
-[[!meta title="Layout"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2010-04-17T21:17:08Z"]]
-
-
 This page is for planning
 the new layout engine [scheduled for NetSurf 4.0](development_plan).
 

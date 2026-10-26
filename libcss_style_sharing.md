@@ -1,8 +1,3 @@
-[[!meta title="LibCSS Style Sharing"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2014-01-03T15:21:20Z"]]
-
-
 At the moment NetSurf does
 not share computed styles. Every element on every page has its own
 unique computed style allocated. Computed styles are quite large.

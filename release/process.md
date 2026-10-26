@@ -1,9 +1,3 @@
-[[!meta title="Release Process"]]
-[[!meta author="DanielSilverstone"]]
-[[!meta date="2016-11-19T12:05:07Z"]]
-
-
-
 # Releasing a new version of NetSurf and libraries
 
 First the libraries and tool sources must be created (only if they

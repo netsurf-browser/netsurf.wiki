@@ -1,8 +1,3 @@
-[[!meta title="Documentation/Treeview"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2010-03-01T02:57:03Z"]]
-
-
 Using the treeview gadget
 (together with core hotlist/history/cookies/sslcert)
 

@@ -1,8 +1,3 @@
-[[!meta title="NetSurf 3.1"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2013-06-09T08:41:26Z"]]
-
-
 This is a list of things
 that still need to be done for the NetSurf 3.1 release.
 

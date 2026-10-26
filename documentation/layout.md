@@ -1,8 +1,3 @@
-[[!meta title="Documentation/Layout"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-11-26T22:20:06Z"]]
-
-
 The modules in the render
 directory process and layout HTML pages.
 

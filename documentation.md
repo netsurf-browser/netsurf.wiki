@@ -1,9 +1,3 @@
-[[!meta title="Documentation"]]
-[[!meta author="DanielSilverstone"]]
-[[!meta date="2012-07-01T07:10:01Z"]]
-
-
-
 *   Organization and Conventions
     1.  [Modular coding style](documentation/modular_coding_style)
     2.  [Directory structure](documentation/directory_structure)

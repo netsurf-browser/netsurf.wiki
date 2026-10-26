@@ -1,8 +1,3 @@
-[[!meta title="Documentation/Contents"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2010-03-01T02:56:11Z"]]
-
-
 The modules in the content
 directory provide the infrastructure for fetching data, managing it in
 memory, and converting it for display.

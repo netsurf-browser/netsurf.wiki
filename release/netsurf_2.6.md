@@ -1,8 +1,3 @@
-[[!meta title="NetSurf 2.6"]]
-[[!meta author="Reverse101"]]
-[[!meta date="2011-10-31T23:41:23Z"]]
-
-
 This is a list of things
 that still need to be fixed before NetSurf 2.6 can be released.
 

@@ -1,7 +1,3 @@
-[[!meta title="Releasing All source package"]]
-[[!meta author="VincentSanders"]]
-[[!meta date="2020-05-23T10:40:07Z"]]
-
 # Release process for all source package
 
 clone the all repo

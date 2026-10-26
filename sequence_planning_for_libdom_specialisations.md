@@ -1,8 +1,3 @@
-[[!meta title="Sequence planning for LibDOM specialisations"]]
-[[!meta author="Parwana"]]
-[[!meta date="2014-05-18T10:57:02Z"]]
-
-
 The following development
 sequence will avoid any dependency conflicts in implementing them:
 

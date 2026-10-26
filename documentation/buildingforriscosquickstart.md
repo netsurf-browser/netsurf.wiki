@@ -1,9 +1,3 @@
-[[!meta title="Documentation/BuildingForRISCOSQuickStart"]]
-[[!meta author="Sprow"]]
-[[!meta date="2015-08-11T21:40:32Z"]]
-
-
-
 <strong>Note:</strong>  
 <span style="text-indent:2em; display: inline-block;">Commands proceeded
 by \# should be done as root</span>  

@@ -1,8 +1,3 @@
-[[!meta title="Todo"]]
-[[!meta author="Chris"]]
-[[!meta date="2011-03-03T19:05:47Z"]]
-
-
 Various Todo lists are
 collected here.
 

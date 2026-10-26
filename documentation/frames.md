@@ -1,8 +1,3 @@
-[[!meta title="Documentation/Frames"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2010-03-01T02:56:32Z"]]
-
-
 Frames cut across many
 parts of the browser.
 

@@ -1,9 +1,3 @@
-[[!meta title="LibDOM/The MutationEvent generation"]]
-[[!meta author="Struggleyb"]]
-[[!meta date="2009-08-09T10:20:48Z"]]
-
-
-
 Events with Methods Generate them
 ---------------------------------
 

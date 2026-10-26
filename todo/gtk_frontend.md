@@ -1,9 +1,3 @@
-[[!meta title="Todo/GTK frontend"]]
-[[!meta author="Jmb"]]
-[[!meta date="2010-12-05T11:23:44Z"]]
-
-
-
 Code quality/Organisation
 -------------------------
 

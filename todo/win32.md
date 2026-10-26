@@ -1,9 +1,3 @@
-[[!meta title="Todo/Win32"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2016-03-22T11:01:47Z"]]
-
-
-
 Issues noted by rjw
 -------------------
 

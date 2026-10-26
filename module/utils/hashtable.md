@@ -1,8 +1,3 @@
-[[!meta title="Module:utils/hashtable"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-01-09T22:37:26Z"]]
-
-
 Write-once string to
 string hash tables.
 

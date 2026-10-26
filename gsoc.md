@@ -1,8 +1,3 @@
-[[!meta title="GSoC"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2010-04-11T10:08:22Z"]]
-
-
 NetSurf is participating
 in Google Summer of Code 2009.
 

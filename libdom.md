@@ -1,9 +1,3 @@
-[[!meta title="LibDOM"]]
-[[!meta author="Parwana"]]
-[[!meta date="2014-03-12T13:43:04Z"]]
-
-
-
 -   [LibDOM homepage](http://www.netsurf-browser.org/projects/libdom/)
 
 Standard Support Status

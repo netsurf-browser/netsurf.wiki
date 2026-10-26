@@ -1,8 +1,3 @@
-[[!meta title="NetSurf 3.2"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2014-04-26T15:00:59Z"]]
-
-
 This page lists the main
 goals for post NetSurf 3.1 development.
 

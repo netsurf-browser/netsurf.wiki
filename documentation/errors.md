@@ -1,8 +1,3 @@
-[[!meta title="Documentation/Errors"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2010-03-01T02:55:53Z"]]
-
-
 This section describes
 error handling in the code.
 

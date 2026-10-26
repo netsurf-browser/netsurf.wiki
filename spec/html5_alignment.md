@@ -1,8 +1,3 @@
-[[!meta title="Spec/HTML5 Alignment"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-11-26T22:20:33Z"]]
-
-
 The way HTML's align
 attribute interacts with CSS properties is only really explained in the
 HTML5 spec. However, the explanation there is quite opaque. Here there

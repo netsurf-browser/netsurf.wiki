@@ -1,9 +1,3 @@
-[[!meta title="Continuous Integration Debian Jessie Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2016-07-06T12:46:14Z"]]
-
-
-
 Debian jessie (8.x) OS install
 ------------------------------
 

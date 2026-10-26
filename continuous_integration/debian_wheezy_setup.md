@@ -1,9 +1,3 @@
-[[!meta title="Continuous Integration Debian Wheezy Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2014-12-20T11:46:57Z"]]
-
-
-
 ## Debian wheezy (7.0) OS install
 
 Install minimal system from netinst CD (attached when VDS is created on

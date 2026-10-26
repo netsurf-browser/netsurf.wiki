@@ -1,8 +1,3 @@
-[[!meta title="Documentation/Front end functions"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-11-26T22:20:01Z"]]
-
-
 This page documents the
 functions that need to be implemented by each platform's front end.
 

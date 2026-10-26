@@ -1,8 +1,3 @@
-[[!meta title="Continuous Integration Mac OS X Yosemite Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2016-02-06T14:27:38Z"]]
-
-
 Install yosemite
 
 set system name in system preferences-\>sharing

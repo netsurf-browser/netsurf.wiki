@@ -1,8 +1,3 @@
-[[!meta title="NetSurf 3.6"]]
-[[!meta author="Chris"]]
-[[!meta date="2016-10-25T17:21:43Z"]]
-
-
 This page lists the main goals for NetSurf 3.6.
 
 # Released 

@@ -1,9 +1,3 @@
-[[!meta title="LibDOM/Core Support Status"]]
-[[!meta author="Struggleyb"]]
-[[!meta date="2009-08-14T09:09:29Z"]]
-
-
-
 DOM Level 1
 -----------
 

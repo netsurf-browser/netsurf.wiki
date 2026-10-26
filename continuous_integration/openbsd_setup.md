@@ -1,9 +1,3 @@
-[[!meta title="Continuous Integration OpenBSD Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2017-09-18T07:53:24Z"]]
-
-
-
 Manual setup of OpenBSD 6.1
 ---------------------------
 

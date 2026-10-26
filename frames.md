@@ -1,8 +1,3 @@
-[[!meta title="Frames"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-11-26T22:20:19Z"]]
-
-
 HTML5 Spec:
 
 -   [4.8.4 The iframe

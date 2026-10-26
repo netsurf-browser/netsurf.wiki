@@ -1,8 +1,3 @@
-[[!meta title="Module:utils/filename"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-01-09T22:36:41Z"]]
-
-
 Central method of
 obtaining unique filenames.
 

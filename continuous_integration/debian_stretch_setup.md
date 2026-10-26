@@ -1,9 +1,3 @@
-[[!meta title="Continuous Integration Debian Stretch Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2017-05-28T12:46:14Z"]]
-
-
-
 ## Debian 9 (Stretch) OS install
 
 ### amd64 VDS install from media

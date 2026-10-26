@@ -1,8 +1,3 @@
-[[!meta title="Module:utils/http"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-01-09T22:37:40Z"]]
-
-
 HTTP header parsing
 functions.
 

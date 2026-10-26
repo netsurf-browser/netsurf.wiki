@@ -1,7 +1,3 @@
-[[!meta title="NetSurf Browser Developer Wiki"]]
-[[!meta author="Netsurf Authors"]]
-
-
 Welcome to the NetSurf development wiki!
 
 Code Documentation

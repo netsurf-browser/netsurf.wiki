@@ -1,7 +1,3 @@
-[[!meta title="Releasing Core Buildsystem Components"]]
-[[!meta author="VincentSanders"]]
-[[!meta date="2020-05-23T10:15:07Z"]]
-
 # Release process for projects using buildsystem
 
 We perform all releases from git simply by pushing a

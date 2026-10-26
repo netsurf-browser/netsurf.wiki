@@ -1,8 +1,3 @@
-[[!meta title="Todo/jmb"]]
-[[!meta author="Jmb"]]
-[[!meta date="2011-02-02T00:29:55Z"]]
-
-
 John-Mark's todo list.
 
 LibParserUtils

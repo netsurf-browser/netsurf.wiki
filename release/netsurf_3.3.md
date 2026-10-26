@@ -1,8 +1,3 @@
-[[!meta title="NetSurf 3.3"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2015-03-08T11:57:14Z"]]
-
-
 This page lists the main
 goals for post NetSurf 3.2 development.
 

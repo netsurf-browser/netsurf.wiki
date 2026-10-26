@@ -1,9 +1,3 @@
-[[!meta title="Documentation/GettingCoding"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2014-03-15T12:02:06Z"]]
-
-
-
 Getting started with the NetSurf code base
 ==========================================
 

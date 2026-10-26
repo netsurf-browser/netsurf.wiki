@@ -1,9 +1,3 @@
-[[!meta title="LibDOM/MinimalSubset"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2012-03-31T09:51:42Z"]]
-
-
-
 Overview
 --------
 

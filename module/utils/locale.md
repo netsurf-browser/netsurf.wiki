@@ -1,8 +1,3 @@
-[[!meta title="Module:utils/locale"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-01-09T22:42:48Z"]]
-
-
 Locale-specific variants
 of ctype.h functions.
 

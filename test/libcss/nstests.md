@@ -1,8 +1,3 @@
-[[!meta title="Test/LibCSS/NStests"]]
-[[!meta author="Jmb"]]
-[[!meta date="2009-07-16T14:01:30Z"]]
-
-
 Testing the NetSurf port
 to LibCSS for regressions against the netsurftest/works test suite.
 

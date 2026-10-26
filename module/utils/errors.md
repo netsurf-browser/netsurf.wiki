@@ -1,8 +1,3 @@
-[[!meta title="Module:utils/errors"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-01-09T22:36:17Z"]]
-
-
 Common error (and OK)
 return codes.
 

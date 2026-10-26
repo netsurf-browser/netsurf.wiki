@@ -1,9 +1,3 @@
-[[!meta title="GSoC/Application"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2014-02-12T18:44:36Z"]]
-
-
-
 About Our Organization
 ----------------------
 

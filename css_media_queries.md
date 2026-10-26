@@ -1,9 +1,3 @@
-[[!meta title="Css media queries"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2015-04-03T13:09:32Z"]]
-
-
-
 irc discussion
 ==============
 

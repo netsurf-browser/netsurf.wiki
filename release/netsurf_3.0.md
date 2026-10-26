@@ -1,8 +1,3 @@
-[[!meta title="NetSurf 3.0"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2013-04-08T14:35:32Z"]]
-
-
 This is a list of things
 that still need to be fixed before NetSurf 3.0 can be released.
 

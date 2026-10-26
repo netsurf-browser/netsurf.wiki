@@ -1,8 +1,3 @@
-[[!meta title="Documentation/GTK Interface"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2010-04-07T17:05:44Z"]]
-
-
 This page describes the
 GTK interface, which lives in the **gtk** directory. This interface is
 used on Linux, BSD, and can be used on other platforms which have a port

@@ -1,9 +1,3 @@
-[[!meta title="GSoC/Requirements"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2009-05-27T01:14:50Z"]]
-
-
-
 Basic requirements for GSoC students
 ------------------------------------
 

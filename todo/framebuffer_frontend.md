@@ -1,9 +1,3 @@
-[[!meta title="Todo/Framebuffer frontend"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-11-26T22:20:37Z"]]
-
-
-
 Bugs
 ----
 

@@ -1,9 +1,3 @@
-[[!meta title="Module:Index"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-01-09T22:43:50Z"]]
-
-
-
 |colspan=3 style="background: gray; color: white" | NetSurf Code Modules|
 |-----------------------------------------------------------------------|
 |Module|Prefix|Purpose|

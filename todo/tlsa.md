@@ -1,8 +1,3 @@
-[[!meta title="Todo/tlsa"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2011-09-07T14:12:14Z"]]
-
-
 Michael's todo list
 
 NetSurf

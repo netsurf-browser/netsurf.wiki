@@ -1,9 +1,3 @@
-[[!meta title="Continuous Integration Debian Bookworm Setup"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2024-05-01T12:46:14Z"]]
-
-
-
 ## Debian 12 (Bookworm) OS install
 
 ### amd64 VDS install

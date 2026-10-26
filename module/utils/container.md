@@ -1,8 +1,3 @@
-[[!meta title="Module:utils/container"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-01-09T22:28:35Z"]]
-
-
 File format for NetSurf
 themes.
 

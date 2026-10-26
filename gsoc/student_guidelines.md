@@ -1,8 +1,3 @@
-[[!meta title="GSoC/Student Guidelines"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2009-05-27T01:13:40Z"]]
-
-
 This page details some of
 the things students thinking of applying to the NetSurf Project during
 the Google Summer of Code 2009 should know, do, and keep in mind.

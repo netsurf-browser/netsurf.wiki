@@ -1,9 +1,3 @@
-[[!meta title="Documentation/Modular Coding Style"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2011-11-26T22:20:15Z"]]
-
-
-
 Modules
 -------
 

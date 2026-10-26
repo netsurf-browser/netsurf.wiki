@@ -1,8 +1,3 @@
-[[!meta title="LibHubbub"]]
-[[!meta author="Parwana"]]
-[[!meta date="2014-07-21T14:30:43Z"]]
-
-
 Following are the places
 where Libhubbub still lacks, although it is now reliable at most places.
 

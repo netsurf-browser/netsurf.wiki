@@ -1,8 +1,3 @@
-[[!meta title="Virtual Host Server"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2017-09-06T11:57:28Z"]]
-
-
 The system providing the
 virtual host services for the NetSurf project is currently named phoenix.
 

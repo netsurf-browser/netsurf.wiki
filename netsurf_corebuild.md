@@ -1,9 +1,3 @@
-[[!meta title="NetSurf Corebuild"]]
-[[!meta author="Kyllikki"]]
-[[!meta date="2018-05-10T11:09:28Z"]]
-
-
-
 ## Makefiles
 
 NetSurf itself does not use the core build system that all libraries

@@ -1,7 +1,3 @@
-[[!meta title="Releasing NetSurf"]]
-[[!meta author="VincentSanders"]]
-[[!meta date="2020-05-23T10:40:07Z"]]
-
 # Release process for NetSurf
 
 ensure you are at the commit from which you want to create the release

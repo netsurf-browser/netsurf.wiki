@@ -1,9 +1,3 @@
-[[!meta title="Todo/RISC OS frontend"]]
-[[!meta author="Stevef"]]
-[[!meta date="2011-03-02T23:29:28Z"]]
-
-
-
 Core Treeview
 -------------
 

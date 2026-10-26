@@ -1,8 +1,3 @@
-[[!meta title="Caveat RISC OS"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2010-03-01T02:57:12Z"]]
-
-
 When working on software
 that must run under RISC OS, there are many issues that you must keep in
 mind that might not be obvious or apparent to people who have never

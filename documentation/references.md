@@ -1,9 +1,3 @@
-[[!meta title="Documentation/References"]]
-[[!meta author="James Bursa"]]
-[[!meta date="2010-03-01T02:57:22Z"]]
-
-
-
 Web Specifications
 ------------------
 

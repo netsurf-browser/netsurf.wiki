@@ -1,8 +1,3 @@
-[[!meta title="NetSurf 2.8"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2011-09-18T12:12:56Z"]]
-
-
 This is a list of things
 that still need to be fixed before NetSurf 2.8 can be released.
 

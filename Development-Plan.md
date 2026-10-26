@@ -1,8 +1,3 @@
-[[!meta title="Development Plan"]]
-[[!meta author="Chris"]]
-[[!meta date="2014-05-11T18:53:19Z"]]
-
-
 This is a planning
 document covering NetSurf development and release goals.
 

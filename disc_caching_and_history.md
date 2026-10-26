@@ -1,8 +1,3 @@
-[[!meta title="Disc Caching and History"]]
-[[!meta author="Tlsa"]]
-[[!meta date="2009-07-08T14:34:46Z"]]
-
-
 This page contains ideas
 for adding a disk cache and improving browsing history.
 

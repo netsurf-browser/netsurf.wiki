@@ -1,9 +1,3 @@
-[[!meta title="Documentation/GitCheatSheet"]]
-[[!meta author="Chris"]]
-[[!meta date="2016-04-28T18:32:38Z"]]
-
-
-
 Git cheat sheet
 ===============
 
