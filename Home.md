@@ -12,7 +12,7 @@ Code Documentation
 Development planning
 --------------------
 
--   [NetSurf Development Plan](development_plan) — contains planning
+-   [NetSurf Development Plan](Development-Plan) — contains planning
     for the next major release.
 -   [Todo Lists](todo) — contains various
     planning documents
