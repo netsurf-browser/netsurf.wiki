@@ -1,4 +1,24 @@
 NetSurf Developer Weekends
 ==========================
 
-[[!inline pages="page(./developer-weekend/*)" archive=yes quick=yes trail=yes rootpage="developer-weekend"]]
+* [May 2024](developer-weekend/may-2024)
+* [November 2022](developer-weekend/nov-2022)
+* [October 2020](developer-weekend/oct-2020)
+* [May 2020](developer-weekend/may-2020)
+* [February 2020](developer-weekend/feb-2020)
+* [December 2019](developer-weekend/dec-2019)
+* [August 2019](developer-weekend/aug-2019)
+* [May 2019](developer-weekend/may-2019)
+* [February 2019](developer-weekend/feb-2019)
+* [November 2018](developer-weekend/nov-2018)
+* [July 2018](developer-weekend/jul-2018)
+* [April 2018](developer-weekend/apr-2018)
+* [January 2018](developer-weekend/jan-2018)
+* [September 2017](developer-weekend/sep-2017)
+* [June 2017](developer-weekend/jun-2017)
+* [February 2017](developer-weekend/feb-2017)
+* [November 2016](developer-weekend/nov-2016)
+* [November 2014](developer-weekend/nov-2014)
+* [January 2014](developer-weekend/jan-2014)
+* [November 2012](developer-weekend/nov-2012)
+* [March 2010](developer-weekend/mar-2010)
