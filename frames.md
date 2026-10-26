@@ -13,7 +13,7 @@ handled in NetSurf. Updates, changes, comments, etc are welcome.
 Current frames implementation
 -----------------------------
 
-See the [frames documentation](documentation/frames).
+See the [frames documentation](frames_implementation).
 
 ### Problems
 

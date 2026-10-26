@@ -1,5 +1,5 @@
 This page is for planning
-the new layout engine [scheduled for NetSurf 4.0](development_plan).
+the new layout engine [scheduled for NetSurf 4.0](Development-Plan).
 
 ### Overview
 

@@ -1,2 +1,2 @@
-1.  REDIRECT [Spec/HTML5 Alignment](spec/html5_alignment)
+1.  REDIRECT [Spec/HTML5 Alignment](html5_alignment)
 

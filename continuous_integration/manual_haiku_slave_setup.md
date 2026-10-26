@@ -1,2 +1,2 @@
-1.  REDIRECT [Continuous Integration Haiku Slave Setup](continuous_integration_haiku_slave_setup)
+1.  REDIRECT [Continuous Integration Haiku Slave Setup](haiku_slave_setup)
 

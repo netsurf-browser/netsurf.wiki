@@ -9,7 +9,7 @@ Prefix
 Depends on
 ----------
 
--   [Module:utils/log](module/utils/log)
+-   [Module:utils/log](log)
 
 Description
 -----------

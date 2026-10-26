@@ -12,7 +12,7 @@ Admin
 -   Update and correct
     [Changelog](http://www.netsurf-browser.org/temp/ChangeLog)
 -   Testing
--   [Release_Process](release/process)
+-   [Release_Process](process)
 -   Debian/Ubuntu packages
 
 ### Timeline

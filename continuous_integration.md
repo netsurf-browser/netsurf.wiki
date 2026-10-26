@@ -27,21 +27,21 @@ The majority of the build slaves are provided by our own
 [virtual host server](virtual_host_server) excepting operating
 systems which cannot be virtualised (principally MAC OS X).
 
-### [Debian 10 (Buster) Setup](continuous_integration/debian_buster_setup)
+### [Debian 10 (Buster) Setup](debian_buster_setup)
 
-### [Debian 9 (Stretch) Setup](continuous_integration/debian_stretch_setup)
+### [Debian 9 (Stretch) Setup](debian_stretch_setup)
 
-### [Fedora 26 Setup](continuous_integration/fedora_26_setup)
+### [Fedora 26 Setup](fedora_26_setup)
 
-### [OpenBSD Setup](continuous_integration/openbsd_setup)
+### [OpenBSD Setup](openbsd_setup)
 
-### [FreeBSD Setup](continuous_integration/freebsd_setup)
+### [FreeBSD Setup](freebsd_setup)
 
-### [Haiku Setup](continuous_integration/haiku_slave_setup)
+### [Haiku Setup](haiku_slave_setup)
 
-### [Mac OS X Snow Leopard Setup](continuous_integration/mac_os_x_snow_leopard_setup)
+### [Mac OS X Snow Leopard Setup](mac_os_x_snow_leopard_setup)
 
-### [Mac OS X Yosemite Setup](continuous_integration/mac_os_x_yosemite_setup)
+### [Mac OS X Yosemite Setup](mac_os_x_yosemite_setup)
 
 ## Network
 
@@ -74,12 +74,12 @@ In addition ssh based tunnels are used to copy data between CI nodes.
 
 ## Historical
 
-The old discussion on [Autobuilder requirements](continuous_integration/autobuilder_requirements) lists requirements for the new autobuilder.
+The old discussion on [Autobuilder requirements](autobuilder_requirements) lists requirements for the new autobuilder.
 
 Obsolete slave setups:
 
-  - [Debian 8 (Jessie) Setup](continuous_integration/debian_jessie_setup)
-  - [Debian 7 (Wheezy) Setup](continuous_integration/debian_wheezy_setup)
-  - [Fedora 25 Setup](continuous_integration/fedora_25_setup)
+  - [Debian 8 (Jessie) Setup](debian_jessie_setup)
+  - [Debian 7 (Wheezy) Setup](debian_wheezy_setup)
+  - [Fedora 25 Setup](fedora_25_setup)
 
 

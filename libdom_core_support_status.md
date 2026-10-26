@@ -1,2 +1,2 @@
-1.  REDIRECT [LibDOM/Core Support Status](libdom/core_support_status)
+1.  REDIRECT [LibDOM/Core Support Status](core_support_status)
 

@@ -211,7 +211,7 @@ Once installed:
 
 This system is a quad core ARMv7 Broadcom using the armhf ABI
 
-Used install media from [http://sjoerd.luon.net/posts/2015/02/debian-stretch-on-rpi2/ Sjored](http///sjoerd.luon.net/posts/2015/02/debian-stretch-on-rpi2/_sjored)
+Used install media from [Sjored](http://sjoerd.luon.net/posts/2015/02/debian-stretch-on-rpi2/)
 
 -   unpack onto micro SD card with bmap-tools
 

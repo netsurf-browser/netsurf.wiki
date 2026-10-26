@@ -7,7 +7,7 @@ need an update) and then the browser itself.
 
 The buildsystem must be released first.
 
-The buildsystem follows exactly the [same process](release/corebuildsystem)
+The buildsystem follows exactly the [same process](corebuildsystem)
 as releasing any other component except there is an additional step.
 
 Because this is the buildsystem and provides the makefiles for all the
@@ -24,18 +24,18 @@ Delete the `public_suffix_list.dat` file and run make, this will cause a
 fresh copy to be downloaded and converted. You will need the correct
 perl modules installed for this step (at least debian package libidna-punycode-perl).
 
-The [release process](release/corebuildsystem) is then the same as
+The [release process](corebuildsystem) is then the same as
 any other module using the core buildsystem.
 
 # Release libutf8proc
 
 May have to update to upstream unless upstream have added a pkg-config file
 
-The [release process](release/corebuildsystem) is largely similar otherwise.
+The [release process](corebuildsystem) is largely similar otherwise.
 
 # Other core buildsystem based libraries
 
-libraries using the core buildsystem all useing the same [release process](release/corebuildsystem).
+libraries using the core buildsystem all useing the same [release process](corebuildsystem).
 
 The libraries to release in order:
 
@@ -58,12 +58,12 @@ The libraries to release in order:
 
 # Releasing NetSurf
 
-NetSurf itself does not use the core buildsystem and has its own [release process](release/netsurfbuildsystem)
+NetSurf itself does not use the core buildsystem and has its own [release process](netsurfbuildsystem)
 
 
 # Releasing the all source
 
-The [all source release process](release/allsource) should then be followed.
+The [all source release process](allsource) should then be followed.
 
 
 # Bugtracker

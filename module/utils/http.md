@@ -9,7 +9,7 @@ Prefix
 Depends on
 ----------
 
--   [Module:utils/errors](module/utils/errors)
+-   [Module:utils/errors](errors)
 
 Description
 -----------

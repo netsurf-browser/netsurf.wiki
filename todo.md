@@ -4,15 +4,15 @@ collected here.
 Components
 ----------
 
--   [Framebuffer frontend](todo/framebuffer_frontend)
--   [GTK Frontend](todo/gtk_frontend)
--   [RISC OS Frontend](todo/risc_os_frontend)
--   [Win32 Windows frontend](todo/win32)
--   [AmigaOS frontend](todo/amigaos_frontend)
+-   [Framebuffer frontend](framebuffer_frontend)
+-   [GTK Frontend](gtk_frontend)
+-   [RISC OS Frontend](risc_os_frontend)
+-   [Win32 Windows frontend](win32)
+-   [AmigaOS frontend](amigaos_frontend)
 
 Individuals
 -----------
 
--   [jmb](todo/jmb)
--   [tlsa](todo/tlsa)
+-   [jmb](jmb)
+-   [tlsa](tlsa)
 

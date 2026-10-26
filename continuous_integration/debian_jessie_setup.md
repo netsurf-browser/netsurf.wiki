@@ -47,7 +47,7 @@ Once installed:
 This system is a dual core ARMv7 allwinner using the armhf ABI
 
 Used the install SD media from
-[http://www.igorpecovnik.com/2014/09/07/banana-pi-debian-sd-image/ Igor Pecovnik](http///www.igorpecovnik.com/2014/09/07/banana-pi-debian-sd-image/_igor_pecovnik)
+[Igor Pecovnik](http://www.igorpecovnik.com/2014/09/07/banana-pi-debian-sd-image/)
 
 -   unzip and write raw file to full size SD card.
 
@@ -71,7 +71,7 @@ Once installed:
 
 This system is a quad core ARMv7 Broadcom using the armhf ABI
 
-Used install media from [http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/ Sjored](http///sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/_sjored)
+Used install media from [Sjored](http://sjoerd.luon.net/posts/2015/02/debian-jessie-on-rpi2/)
 
 -   unpack onto micro SD card with bmap-tools
 
@@ -102,7 +102,7 @@ Once installed:
 This system is a quad core ARMv7 allwinner H3 using the armhf ABI
 
 Used "mini" install media from
-[http://www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=342 loboris](http///www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=342_loboris)
+[loboris](http://www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=342)
 
 -   unpack image and write to micro SD card and configure as per loboris
     instructions, careful installation steps are not immediately obvious

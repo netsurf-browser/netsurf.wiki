@@ -15,7 +15,7 @@ if xcode 4 is installed you need to do:
 
 `sudo xcodebuild -license`
 
-Install [https://code.google.com/p/tunnelblick/ tunnelblick](https///code.google.com/p/tunnelblick/_tunnelblick) and configure for
+Install [tunnelblick](https://code.google.com/p/tunnelblick/) and configure for
 auto start openvpn to ci master
 
 Download Mac Ports:

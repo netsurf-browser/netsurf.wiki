@@ -14,7 +14,7 @@ Development planning
     planning documents
 -   [LibDOM](libdom) — status of LibDOM
     project
--   [LibCSS](test/libcss/nstests) — status of tests
+-   [LibCSS](nstests) — status of tests
 -   [NetSurf using core buildsystem](netsurf_corebuild) - proposal for source
     restructure and use of core buildsystem
 -   [Developer Weekends](developer-weekend) - Times we got together and did stuff
@@ -30,10 +30,10 @@ Development planning
 Release planning
 ----------------
 
-The [Release Process](release/process) details what needs to
+The [Release Process](process) details what needs to
 be done for a release.
 
-[Unreleased](release/netsurf_3.7) — Organisation of next release.
+[Unreleased](netsurf_3.7) — Organisation of next release.
 
 [Releases](release)
 
@@ -41,15 +41,15 @@ Google Summer of Code
 ---------------------
 
 -   [Google Summer of Code Information](gsoc)
--   [GSoC Student Guidelines](gsoc/student_guidelines) — contains helpful
+-   [GSoC Student Guidelines](student_guidelines) — contains helpful
     information for students interested in working on NetSurf over the
     Google Summer of Code 2009. Specially, how to get on our good side!
--   [GSoC Requirements](gsoc/requirements)
+-   [GSoC Requirements](requirements)
 
 Other Resources
 ---------------
 
--   [NetSurf Society](society/) — Information about
+-   [NetSurf Society](society) — Information about
     the society.
 -   [NetSurf Web Site](http://www.netsurf-browser.org/) — contains
     user-facing and high-level development information.

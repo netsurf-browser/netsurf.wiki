@@ -1,2 +1,2 @@
-1.  REDIRECT [GSoC/](gsoc/)
+1.  REDIRECT [GSoC/](gsoc)
 
