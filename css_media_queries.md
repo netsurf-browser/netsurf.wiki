@@ -3,7 +3,6 @@
 [[!meta date="2015-04-03T13:09:32Z"]]
 
 
-[[!toc]]
 
 irc discussion
 ==============

@@ -3,7 +3,7 @@
 [[!meta date="2009-07-08T14:34:46Z"]]
 
 
-[[!toc]] This page contains ideas
+This page contains ideas
 for adding a disk cache and improving browsing history.
 
 Aims

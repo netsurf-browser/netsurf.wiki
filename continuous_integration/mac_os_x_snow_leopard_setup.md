@@ -3,7 +3,6 @@
 [[!meta date="2016-02-06T11:52:56Z"]]
 
 
-[[!toc]]
 
 Manual Installation
 -------------------

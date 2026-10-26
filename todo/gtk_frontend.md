@@ -3,7 +3,6 @@
 [[!meta date="2010-12-05T11:23:44Z"]]
 
 
-[[!toc]]
 
 Code quality/Organisation
 -------------------------

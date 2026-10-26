@@ -3,7 +3,7 @@
 [[!meta date="2011-01-09T22:36:17Z"]]
 
 
-[[!toc]] Common error (and OK)
+Common error (and OK)
 return codes.
 
 Prefix

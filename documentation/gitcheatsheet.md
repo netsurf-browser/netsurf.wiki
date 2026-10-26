@@ -3,7 +3,6 @@
 [[!meta date="2016-04-28T18:32:38Z"]]
 
 
-[[!toc]]
 
 Git cheat sheet
 ===============

@@ -3,7 +3,7 @@
 [[!meta date="2011-01-09T22:28:35Z"]]
 
 
-[[!toc]] File format for NetSurf
+File format for NetSurf
 themes.
 
 :   ''Note: possibly incomplete; no themes currently exist.

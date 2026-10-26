@@ -3,7 +3,6 @@
 [[!meta date="2011-01-09T22:43:50Z"]]
 
 
-[[!toc]]
 
 |colspan=3 style="background: gray; color: white" | NetSurf Code Modules|
 |-----------------------------------------------------------------------|

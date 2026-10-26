@@ -3,5 +3,5 @@
 [[!meta date="2014-06-20T15:03:32Z"]]
 
 
-[[!toc]] **Page was empty**
+**Page was empty**
 

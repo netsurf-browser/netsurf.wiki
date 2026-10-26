@@ -3,7 +3,6 @@
 [[!meta date="2010-03-01T02:57:22Z"]]
 
 
-[[!toc]]
 
 Web Specifications
 ------------------

@@ -3,7 +3,7 @@
 [[!meta date="2009-07-08T13:38:43Z"]]
 
 
-[[!toc]] The current autobuilder
+The current autobuilder
 script is in need of an overhaul. Additionally, we need more features
 for it to be useful in the future. This page enumerates the features we
 need.

@@ -3,7 +3,7 @@
 [[!meta date="2011-03-03T19:05:47Z"]]
 
 
-[[!toc]] Various Todo lists are
+Various Todo lists are
 collected here.
 
 Components

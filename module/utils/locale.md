@@ -3,7 +3,7 @@
 [[!meta date="2011-01-09T22:42:48Z"]]
 
 
-[[!toc]] Locale-specific variants
+Locale-specific variants
 of ctype.h functions.
 
 Prefix

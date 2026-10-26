@@ -3,7 +3,7 @@
 [[!meta date="2016-02-06T14:27:38Z"]]
 
 
-[[!toc]] Install yosemite
+Install yosemite
 
 set system name in system preferences-\>sharing
 

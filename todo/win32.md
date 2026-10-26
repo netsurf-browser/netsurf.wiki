@@ -3,7 +3,6 @@
 [[!meta date="2016-03-22T11:01:47Z"]]
 
 
-[[!toc]]
 
 Issues noted by rjw
 -------------------

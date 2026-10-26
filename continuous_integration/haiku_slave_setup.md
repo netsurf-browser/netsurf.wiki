@@ -3,7 +3,7 @@
 [[!meta date="2014-11-21T12:14:02Z"]]
 
 
-[[!toc]] install nightly x86 GCC 2
+install nightly x86 GCC 2
 Hybrid (http://download.haiku-os.org/nightly-images/x86\_gcc2\_hybrid/)
 
 once installed

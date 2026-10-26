@@ -3,7 +3,6 @@
 [[!meta date="2018-05-10T11:09:28Z"]]
 
 
-[[!toc]]
 
 ## Makefiles
 

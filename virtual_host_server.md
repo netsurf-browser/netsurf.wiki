@@ -3,7 +3,7 @@
 [[!meta date="2017-09-06T11:57:28Z"]]
 
 
-[[!toc]] The system providing the
+The system providing the
 virtual host services for the NetSurf project is currently named phoenix.
 
 Access is \*only\* via the NetSurf VPN. For VPN access contact vince@netsurf-browser.org Developers can also use their ssh key access to ci.netsurf-browser.org and on from there

@@ -3,7 +3,7 @@
 [[!meta date="2010-03-01T02:57:03Z"]]
 
 
-[[!toc]] Using the treeview gadget
+Using the treeview gadget
 (together with core hotlist/history/cookies/sslcert)
 
 Providing front end specific bits

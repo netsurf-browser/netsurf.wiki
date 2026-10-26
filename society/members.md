@@ -3,7 +3,7 @@
 [[!meta date="2013-07-20T09:58:57Z"]]
 
 
-[[!toc]] Currently the Committee
+Currently the Committee
 is:
 
 -   Michael Drake, Chair

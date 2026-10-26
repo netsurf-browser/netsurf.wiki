@@ -3,7 +3,7 @@
 [[!meta date="2011-11-26T22:20:19Z"]]
 
 
-[[!toc]] HTML5 Spec:
+HTML5 Spec:
 
 -   [4.8.4 The iframe
     element](http://www.whatwg.org/specs/web-apps/current-work/multipage/the-iframe-element.html#the-iframe-element)

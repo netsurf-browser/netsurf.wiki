@@ -3,7 +3,7 @@
 [[!meta date="2011-01-09T22:37:40Z"]]
 
 
-[[!toc]] HTTP header parsing
+HTTP header parsing
 functions.
 
 Prefix

@@ -3,7 +3,6 @@
 [[!meta date="2014-12-20T11:46:57Z"]]
 
 
-[[!toc]]
 
 ## Debian wheezy (7.0) OS install
 

@@ -3,7 +3,6 @@
 [[!meta date="2014-02-12T18:44:36Z"]]
 
 
-[[!toc]]
 
 About Our Organization
 ----------------------

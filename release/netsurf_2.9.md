@@ -3,7 +3,7 @@
 [[!meta date="2012-04-26T13:28:42Z"]]
 
 
-[[!toc]] This is a list of things
+This is a list of things
 that still need to be fixed before NetSurf 2.9 can be released.
 
 Code

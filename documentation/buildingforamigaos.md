@@ -3,7 +3,6 @@
 [[!meta date="2016-06-27T19:13:10Z"]]
 
 
-[[!toc]]
 
 Building NetSurf for AmigaOS 3.5+ (m68k-unknown-amigaos)
 ========================================================

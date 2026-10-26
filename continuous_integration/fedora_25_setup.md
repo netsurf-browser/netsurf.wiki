@@ -3,7 +3,6 @@
 [[!meta date="2017-05-28T12:46:14Z"]]
 
 
-[[!toc]]
 
 ## Fedora 25 OS install
 

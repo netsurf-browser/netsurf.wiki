@@ -3,7 +3,6 @@
 [[!meta date="2009-08-09T10:20:48Z"]]
 
 
-[[!toc]]
 
 Events with Methods Generate them
 ---------------------------------

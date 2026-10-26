@@ -3,7 +3,6 @@
 [[!meta date="2009-05-27T01:14:50Z"]]
 
 
-[[!toc]]
 
 Basic requirements for GSoC students
 ------------------------------------

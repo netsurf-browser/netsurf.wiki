@@ -3,7 +3,7 @@
 [[!meta date="2009-07-16T14:01:30Z"]]
 
 
-[[!toc]] Testing the NetSurf port
+Testing the NetSurf port
 to LibCSS for regressions against the netsurftest/works test suite.
 
     3d-border-colour.html ---------------------------------------------- OK

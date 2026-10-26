@@ -3,7 +3,7 @@
 [[!meta date="2011-01-09T22:37:11Z"]]
 
 
-[[!toc]] Finds resource files in a
+Finds resource files in a
 list of locations.
 
 Prefix

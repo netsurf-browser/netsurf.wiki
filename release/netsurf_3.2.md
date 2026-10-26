@@ -3,7 +3,7 @@
 [[!meta date="2014-04-26T15:00:59Z"]]
 
 
-[[!toc]] This page lists the main
+This page lists the main
 goals for post NetSurf 3.1 development.
 
 Important / Urgent

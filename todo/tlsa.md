@@ -3,7 +3,7 @@
 [[!meta date="2011-09-07T14:12:14Z"]]
 
 
-[[!toc]] Michael's todo list
+Michael's todo list
 
 NetSurf
 -------

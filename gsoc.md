@@ -3,7 +3,7 @@
 [[!meta date="2010-04-11T10:08:22Z"]]
 
 
-[[!toc]] NetSurf is participating
+NetSurf is participating
 in Google Summer of Code 2009.
 
 -   [GSoC Student Guidelines](gsoc/student_guidelines)

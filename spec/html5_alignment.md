@@ -3,7 +3,7 @@
 [[!meta date="2011-11-26T22:20:33Z"]]
 
 
-[[!toc]] The way HTML's align
+The way HTML's align
 attribute interacts with CSS properties is only really explained in the
 HTML5 spec. However, the explanation there is quite opaque. Here there
 is a clearer version with more explanation.

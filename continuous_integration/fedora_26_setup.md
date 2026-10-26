@@ -2,7 +2,6 @@
 [[!meta author="Kyllikki"]]
 [[!meta date="2017-09-06T09:44:14Z"]]
 
-[[!toc]]
 
 ## Fedora 26 OS install
 

@@ -3,7 +3,6 @@
 [[!meta date="2014-03-15T12:02:06Z"]]
 
 
-[[!toc]]
 
 Getting started with the NetSurf code base
 ==========================================

@@ -3,7 +3,7 @@
 [[!meta date="2010-03-01T02:56:32Z"]]
 
 
-[[!toc]] Frames cut across many
+Frames cut across many
 parts of the browser.
 
 Representation in content

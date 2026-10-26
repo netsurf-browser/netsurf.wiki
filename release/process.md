@@ -3,7 +3,6 @@
 [[!meta date="2016-11-19T12:05:07Z"]]
 
 
-[[!toc]]
 
 # Releasing a new version of NetSurf and libraries
 

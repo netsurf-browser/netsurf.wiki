@@ -3,7 +3,7 @@
 [[!meta date="2014-05-18T10:57:02Z"]]
 
 
-[[!toc]] The following development
+The following development
 sequence will avoid any dependency conflicts in implementing them:
 
 ` interface HTMLBaseFontElement : HTMLElement {`  

@@ -3,7 +3,7 @@
 [[!meta date="2010-03-01T02:55:53Z"]]
 
 
-[[!toc]] This section describes
+This section describes
 error handling in the code.
 
 The most common serious error is memory exhaustion. If malloc(),

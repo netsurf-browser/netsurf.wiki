@@ -3,7 +3,7 @@
 [[!meta date="2013-06-09T08:41:26Z"]]
 
 
-[[!toc]] This is a list of things
+This is a list of things
 that still need to be done for the NetSurf 3.1 release.
 
 Admin

@@ -3,7 +3,6 @@
 [[!meta date="2009-08-22T13:35:45Z"]]
 
 
-[[!toc]]
 
 
     1. For bool property, we deal it as: if there is a Attr node for it, its value is true, otherwise its value is false;

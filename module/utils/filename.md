@@ -3,7 +3,7 @@
 [[!meta date="2011-01-09T22:36:41Z"]]
 
 
-[[!toc]] Central method of
+Central method of
 obtaining unique filenames.
 
 Prefix

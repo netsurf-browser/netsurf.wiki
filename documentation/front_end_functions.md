@@ -3,7 +3,7 @@
 [[!meta date="2011-11-26T22:20:01Z"]]
 
 
-[[!toc]] This page documents the
+This page documents the
 functions that need to be implemented by each platform's front end.
 
 :   *Note: in progress and incomplete*

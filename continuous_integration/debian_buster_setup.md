@@ -3,7 +3,6 @@
 [[!meta date="2018-12-21T12:46:14Z"]]
 
 
-[[!toc]]
 
 ## Debian 10 (Buster) OS install
 

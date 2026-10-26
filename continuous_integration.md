@@ -3,7 +3,6 @@
 [[!meta date="2016-02-06T11:38:14Z"]]
 
 
-[[!toc]] 
 
 The CI system is a jenkins instance accessed at <http://ci.netsurf-browser.org/>
 

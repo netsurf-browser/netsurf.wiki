@@ -3,7 +3,6 @@
 [[!meta date="2014-03-12T13:43:04Z"]]
 
 
-[[!toc]]
 
 -   [LibDOM homepage](http://www.netsurf-browser.org/projects/libdom/)
 

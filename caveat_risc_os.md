@@ -3,7 +3,7 @@
 [[!meta date="2010-03-01T02:57:12Z"]]
 
 
-[[!toc]] When working on software
+When working on software
 that must run under RISC OS, there are many issues that you must keep in
 mind that might not be obvious or apparent to people who have never
 written software for RISC OS before. This page describes some of them.

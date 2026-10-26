@@ -3,7 +3,6 @@
 [[!meta date="2012-07-01T07:10:01Z"]]
 
 
-[[!toc]]
 
 *   Organization and Conventions
     1.  [Modular coding style](documentation/modular_coding_style)

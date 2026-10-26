@@ -3,7 +3,7 @@
 [[!meta date="2011-11-26T22:20:06Z"]]
 
 
-[[!toc]] The modules in the render
+The modules in the render
 directory process and layout HTML pages.
 
 Overview

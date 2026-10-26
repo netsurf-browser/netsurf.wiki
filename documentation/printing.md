@@ -3,7 +3,7 @@
 [[!meta date="2010-03-01T02:56:52Z"]]
 
 
-[[!toc]] This document is supposed
+This document is supposed
 to be a short guide of adding paged output to NetSurf. Currently the two
 pieces of code using the print implementation are PDF export and GTK
 printing.

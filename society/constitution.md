@@ -3,7 +3,7 @@
 [[!meta date="2009-07-08T14:55:53Z"]]
 
 
-[[!toc]] This is the constitution
+This is the constitution
 of the NetSurf Society.
 
 1.  This document details the constitution of the the NetSurf Project

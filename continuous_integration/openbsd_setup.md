@@ -3,7 +3,6 @@
 [[!meta date="2017-09-18T07:53:24Z"]]
 
 
-[[!toc]]
 
 Manual setup of OpenBSD 6.1
 ---------------------------

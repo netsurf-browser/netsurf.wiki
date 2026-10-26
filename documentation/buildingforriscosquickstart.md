@@ -3,7 +3,6 @@
 [[!meta date="2015-08-11T21:40:32Z"]]
 
 
-[[!toc]]
 
 <strong>Note:</strong>  
 <span style="text-indent:2em; display: inline-block;">Commands proceeded

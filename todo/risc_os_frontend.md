@@ -3,7 +3,6 @@
 [[!meta date="2011-03-02T23:29:28Z"]]
 
 
-[[!toc]]
 
 Core Treeview
 -------------

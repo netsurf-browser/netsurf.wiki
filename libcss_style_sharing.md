@@ -3,7 +3,7 @@
 [[!meta date="2014-01-03T15:21:20Z"]]
 
 
-[[!toc]] At the moment NetSurf does
+At the moment NetSurf does
 not share computed styles. Every element on every page has its own
 unique computed style allocated. Computed styles are quite large.
 Consider the following page:

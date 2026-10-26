@@ -3,7 +3,6 @@
 [[!meta date="2016-07-06T12:46:14Z"]]
 
 
-[[!toc]]
 
 Debian jessie (8.x) OS install
 ------------------------------

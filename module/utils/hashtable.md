@@ -3,7 +3,7 @@
 [[!meta date="2011-01-09T22:37:26Z"]]
 
 
-[[!toc]] Write-once string to
+Write-once string to
 string hash tables.
 
 Prefix

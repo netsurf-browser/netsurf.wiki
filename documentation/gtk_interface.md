@@ -3,7 +3,7 @@
 [[!meta date="2010-04-07T17:05:44Z"]]
 
 
-[[!toc]] This page describes the
+This page describes the
 GTK interface, which lives in the **gtk** directory. This interface is
 used on Linux, BSD, and can be used on other platforms which have a port
 of GTK.

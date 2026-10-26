@@ -3,7 +3,6 @@
 [[!meta date="2024-05-01T12:46:14Z"]]
 
 
-[[!toc]]
 
 ## Debian 12 (Bookworm) OS install
 

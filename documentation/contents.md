@@ -3,7 +3,7 @@
 [[!meta date="2010-03-01T02:56:11Z"]]
 
 
-[[!toc]] The modules in the content
+The modules in the content
 directory provide the infrastructure for fetching data, managing it in
 memory, and converting it for display.
 

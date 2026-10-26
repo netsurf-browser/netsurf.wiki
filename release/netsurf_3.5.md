@@ -3,7 +3,7 @@
 [[!meta date="2016-03-22T21:58:40Z"]]
 
 
-[[!toc]] This page lists the main
+This page lists the main
 goals for NetSurf 3.5.
 
 Important

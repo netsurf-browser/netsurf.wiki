@@ -3,7 +3,7 @@
 [[!meta date="2014-02-14T15:04:04Z"]]
 
 
-[[!toc]] This is the
+This is the
 [NetSurf](http://www.netsurf-browser.org/) project's ideas page for
 Google Summer of Code 2014.
 
